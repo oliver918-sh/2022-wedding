@@ -1,0 +1,669 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>2022 涵结婚纪念</title>
+  <style>
+    :root {
+      --red: #8f0508;
+      --red-deep: #520002;
+      --gold: #c89b5c;
+      --cream: #fff7ee;
+      --paper: #fbf3e8;
+      --ink: #2e1917;
+      --muted: #826863;
+      --line: rgba(122, 66, 55, .18);
+      --shadow: 0 18px 52px rgba(83, 27, 18, .16);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--paper);
+      font-family: "Microsoft YaHei", "PingFang SC", "Noto Serif SC", "Songti SC", serif;
+      line-height: 1.7;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .topbar {
+      position: fixed;
+      z-index: 20;
+      top: 0;
+      left: 0;
+      right: 0;
+      color: #fff;
+      background: rgba(65, 0, 2, .46);
+      border-bottom: 1px solid rgba(255, 255, 255, .2);
+      backdrop-filter: blur(14px);
+    }
+
+    .nav {
+      width: min(1120px, calc(100% - 32px));
+      height: 64px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+      font-weight: 800;
+      letter-spacing: 0;
+    }
+
+    .seal {
+      width: 34px;
+      height: 34px;
+      display: grid;
+      place-items: center;
+      border: 1px solid rgba(255, 255, 255, .5);
+      border-radius: 50%;
+      color: #fff;
+      background: rgba(255, 255, 255, .12);
+      font-size: 16px;
+    }
+
+    .links {
+      display: flex;
+      gap: 18px;
+      color: rgba(255, 255, 255, .84);
+      font-size: 14px;
+      white-space: nowrap;
+    }
+
+    .links a:hover {
+      color: #fff;
+    }
+
+    .hero {
+      position: relative;
+      min-height: 94vh;
+      display: grid;
+      align-items: center;
+      overflow: hidden;
+      color: #fff;
+      background:
+        linear-gradient(90deg, rgba(61, 0, 3, .92) 0%, rgba(89, 0, 4, .75) 39%, rgba(89, 0, 4, .08) 73%),
+        url("assets/wedding-202212/mmexport1670223002480.jpg") center / cover no-repeat;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 120px;
+      background: linear-gradient(180deg, transparent, var(--paper));
+      pointer-events: none;
+    }
+
+    .hero-inner {
+      position: relative;
+      z-index: 1;
+      width: min(1120px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 104px 0 92px;
+    }
+
+    .eyebrow {
+      margin: 0 0 18px;
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      color: rgba(255, 255, 255, .86);
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 0;
+    }
+
+    .eyebrow::before,
+    .eyebrow::after {
+      content: "";
+      width: 30px;
+      height: 1px;
+      background: var(--gold);
+    }
+
+    h1 {
+      max-width: 720px;
+      margin: 0;
+      font-size: clamp(46px, 8vw, 92px);
+      line-height: 1.02;
+      letter-spacing: 0;
+      font-weight: 900;
+    }
+
+    .hero-copy {
+      max-width: 560px;
+      margin: 24px 0 0;
+      color: rgba(255, 255, 255, .84);
+      font-size: clamp(17px, 2.1vw, 21px);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 34px;
+    }
+
+    .button {
+      min-height: 46px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid transparent;
+      border-radius: 999px;
+      padding: 0 20px;
+      font-weight: 800;
+      letter-spacing: 0;
+    }
+
+    .button.primary {
+      color: var(--red-deep);
+      background: #fff;
+    }
+
+    .button.secondary {
+      color: #fff;
+      border-color: rgba(255, 255, 255, .42);
+      background: rgba(255, 255, 255, .08);
+    }
+
+    .section {
+      width: min(1120px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 76px 0;
+    }
+
+    .section-head {
+      display: grid;
+      grid-template-columns: minmax(230px, .72fr) minmax(260px, 1fr);
+      gap: 42px;
+      align-items: end;
+      margin-bottom: 30px;
+    }
+
+    h2 {
+      margin: 0;
+      font-size: clamp(30px, 5vw, 52px);
+      line-height: 1.12;
+      letter-spacing: 0;
+    }
+
+    .intro {
+      margin: 0;
+      color: var(--muted);
+      font-size: 16px;
+    }
+
+    .date-panel {
+      display: grid;
+      grid-template-columns: 1fr 1.1fr;
+      gap: 18px;
+      align-items: stretch;
+    }
+
+    .date-card,
+    .vow-card {
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: rgba(255, 255, 255, .68);
+      box-shadow: var(--shadow);
+    }
+
+    .date-card {
+      padding: 34px;
+      color: #fff;
+      background:
+        radial-gradient(circle at 82% 16%, rgba(255, 255, 255, .2), transparent 28%),
+        linear-gradient(145deg, var(--red), var(--red-deep));
+    }
+
+    .date-card .year {
+      display: block;
+      color: rgba(255, 255, 255, .78);
+      font-size: 22px;
+      font-weight: 800;
+    }
+
+    .date-card .month {
+      display: block;
+      margin-top: 10px;
+      font-size: clamp(56px, 10vw, 106px);
+      line-height: 1;
+      font-weight: 900;
+    }
+
+    .date-card .caption {
+      display: block;
+      margin-top: 18px;
+      color: rgba(255, 255, 255, .8);
+    }
+
+    .vow-card {
+      padding: 34px;
+    }
+
+    .vow-card p {
+      margin: 0;
+      font-size: clamp(20px, 3vw, 30px);
+      line-height: 1.55;
+      color: var(--ink);
+    }
+
+    .vow-card span {
+      display: block;
+      margin-top: 18px;
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    .feature-grid {
+      display: grid;
+      grid-template-columns: 1.2fr .8fr;
+      gap: 18px;
+      align-items: stretch;
+    }
+
+    .feature-photo {
+      min-height: 520px;
+      overflow: hidden;
+      border-radius: 22px;
+      background: #fff;
+      box-shadow: var(--shadow);
+    }
+
+    .feature-side {
+      display: grid;
+      gap: 18px;
+    }
+
+    .small-photo {
+      min-height: 250px;
+      overflow: hidden;
+      border-radius: 22px;
+      background: #fff;
+      box-shadow: var(--shadow);
+    }
+
+    .story-band {
+      background: #fff9f1;
+      border-block: 1px solid var(--line);
+    }
+
+    .story {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+
+    .story-item {
+      min-height: 210px;
+      padding: 26px;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: #fff;
+    }
+
+    .story-item strong {
+      display: block;
+      color: var(--red);
+      font-size: 28px;
+      line-height: 1;
+    }
+
+    .story-item h3 {
+      margin: 22px 0 10px;
+      font-size: 22px;
+      line-height: 1.25;
+    }
+
+    .story-item p {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      grid-auto-rows: 260px;
+      gap: 12px;
+    }
+
+    .gallery figure {
+      position: relative;
+      margin: 0;
+      overflow: hidden;
+      border-radius: 16px;
+      background: #fff;
+      box-shadow: 0 12px 28px rgba(83, 27, 18, .08);
+    }
+
+    .gallery figure:nth-child(1),
+    .gallery figure:nth-child(8),
+    .gallery figure:nth-child(13) {
+      grid-column: span 2;
+    }
+
+    .gallery figure:nth-child(2),
+    .gallery figure:nth-child(6),
+    .gallery figure:nth-child(11) {
+      grid-row: span 2;
+    }
+
+    .gallery figcaption {
+      position: absolute;
+      left: 12px;
+      right: 12px;
+      bottom: 12px;
+      padding: 8px 10px;
+      border-radius: 999px;
+      color: #fff;
+      background: rgba(64, 16, 13, .46);
+      backdrop-filter: blur(8px);
+      font-size: 13px;
+      text-align: center;
+    }
+
+    .closing {
+      position: relative;
+      min-height: 540px;
+      display: grid;
+      align-items: end;
+      overflow: hidden;
+      border-radius: 24px;
+      color: #fff;
+      background:
+        linear-gradient(180deg, rgba(56, 10, 8, .06), rgba(56, 10, 8, .78)),
+        url("assets/wedding-202212/mmexport1671054260053.jpg") center / cover no-repeat;
+      box-shadow: var(--shadow);
+    }
+
+    .closing-text {
+      max-width: 660px;
+      padding: 36px;
+    }
+
+    .closing-text h2 {
+      font-size: clamp(32px, 5vw, 58px);
+    }
+
+    .closing-text p {
+      margin: 16px 0 0;
+      color: rgba(255, 255, 255, .82);
+      font-size: 17px;
+    }
+
+    footer {
+      width: min(1120px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 10px 0 34px;
+      display: flex;
+      justify-content: space-between;
+      gap: 14px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    @media (max-width: 900px) {
+      .section-head,
+      .date-panel,
+      .feature-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .story {
+        grid-template-columns: 1fr;
+      }
+
+      .gallery {
+        grid-template-columns: repeat(2, 1fr);
+        grid-auto-rows: 230px;
+      }
+
+      .gallery figure:nth-child(1),
+      .gallery figure:nth-child(8),
+      .gallery figure:nth-child(13),
+      .gallery figure:nth-child(2),
+      .gallery figure:nth-child(6),
+      .gallery figure:nth-child(11) {
+        grid-column: span 1;
+        grid-row: span 1;
+      }
+    }
+
+    @media (max-width: 560px) {
+      .nav {
+        width: min(100% - 24px, 1120px);
+      }
+
+      .links {
+        gap: 10px;
+        font-size: 13px;
+      }
+
+      .links a:nth-child(2) {
+        display: none;
+      }
+
+      .brand span:last-child {
+        max-width: 120px;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+      }
+
+      .hero {
+        min-height: 94vh;
+        background-position: 58% center;
+      }
+
+      .hero-inner,
+      .section,
+      footer {
+        width: min(100% - 24px, 1120px);
+      }
+
+      .button {
+        width: 100%;
+      }
+
+      .section {
+        padding: 54px 0;
+      }
+
+      .date-card,
+      .vow-card,
+      .story-item,
+      .closing-text {
+        padding: 24px;
+      }
+
+      .feature-photo,
+      .small-photo,
+      .closing {
+        min-height: 430px;
+      }
+
+      .gallery {
+        grid-template-columns: 1fr;
+        grid-auto-rows: 420px;
+      }
+
+      footer {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <nav class="nav" aria-label="页面导航">
+      <a class="brand" href="#top">
+        <span class="seal">囍</span>
+        <span>2022 涵结婚</span>
+      </a>
+      <div class="links">
+        <a href="#date">日子</a>
+        <a href="#story">故事</a>
+        <a href="#gallery">相册</a>
+        <a href="#end">祝福</a>
+      </div>
+    </nav>
+  </header>
+
+  <section class="hero" id="top">
+    <div class="hero-inner">
+      <p class="eyebrow">2022 婚礼纪念</p>
+      <h1>从今天起，把平凡日子过成彼此的答案。</h1>
+      <p class="hero-copy">
+        这一页留给涵的结婚纪念：红底合影、街角阳光、冬日外景，还有那些被镜头保存下来的笑意。
+      </p>
+      <div class="hero-actions">
+        <a class="button primary" href="#gallery">看完整相册</a>
+        <a class="button secondary" href="#date">查看这个日子</a>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <section class="section" id="date">
+      <div class="section-head">
+        <h2>一个被认真记住的日子。</h2>
+        <p class="intro">
+          文件夹名写着 202212，照片里有正式登记照，也有轻松自然的外景。页面用红色作为主调，保留婚礼的庄重，也让相册部分更温暖。
+        </p>
+      </div>
+
+      <div class="date-panel">
+        <div class="date-card">
+          <span class="year">YEAR</span>
+          <span class="month">2022.12</span>
+          <span class="caption">涵结婚纪念 / Wedding Memories</span>
+        </div>
+        <div class="vow-card">
+          <p>愿以后每一个普通早晨，都有人一起出门；每一次回头，都看见同一个方向。</p>
+          <span>把这一组照片留在这里，作为一个温柔的开始。</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="feature-grid">
+        <div class="feature-photo">
+          <img src="assets/wedding-202212/mmexport1671054266774.jpg" alt="婚礼外景合影" />
+        </div>
+        <div class="feature-side">
+          <div class="small-photo">
+            <img src="assets/wedding-202212/mmexport1671054314839.jpg" alt="街角外景照片" />
+          </div>
+          <div class="small-photo">
+            <img src="assets/wedding-202212/mmexport1671054305545.jpg" alt="阳光下的互动照片" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="story-band" id="story">
+      <section class="section">
+        <div class="section-head">
+          <h2>镜头里的三种心情。</h2>
+          <p class="intro">
+            页面没有加入脚本，所有效果都来自 HTML 和 CSS。照片被分成正式、街景和日常三个节奏，适合直接打开和分享。
+          </p>
+        </div>
+
+        <div class="story">
+          <article class="story-item">
+            <strong>01</strong>
+            <h3>正式</h3>
+            <p>红底合影让纪念有了清楚的开始，也让第一页一眼看见“结婚”的主题。</p>
+          </article>
+          <article class="story-item">
+            <strong>02</strong>
+            <h3>自然</h3>
+            <p>街边、窗前、树影和阳光，把两个人之间的轻松感留了下来。</p>
+          </article>
+          <article class="story-item">
+            <strong>03</strong>
+            <h3>长久</h3>
+            <p>结婚不是一张照片，而是从这一天开始，把很多日子慢慢过好。</p>
+          </article>
+        </div>
+      </section>
+    </div>
+
+    <section class="section" id="gallery">
+      <div class="section-head">
+        <h2>完整相册。</h2>
+        <p class="intro">
+          这里收纳了文件夹中的 19 张照片。横图和竖图混排，保留影楼水印，不做过度裁剪。
+        </p>
+      </div>
+
+      <div class="gallery">
+        <figure><img src="assets/wedding-202212/mmexport1670223002480.jpg" alt="红底登记合影" /><figcaption>红底合影</figcaption></figure>
+        <figure><img src="assets/wedding-202212/mmexport1671054260053.jpg" alt="外景照片 1" /><figcaption>外景 01</figcaption></figure>
+        <figure><img src="assets/wedding-202212/mmexport1671054266774.jpg" alt="外景照片 2" /><figcaption>外景 02</figcaption></figure>
+        <figure><img src="assets/wedding-202212/mmexport1671054273841.jpg" alt="外景照片 3" /><figcaption>外景 03</figcaption></figure>
+        <figure><img src="assets/wedding-202212/mmexport1671054279443.jpg" alt="外景照片 4" /><figcaption>外景 04</figcaption></figure>
+        <figure><img src="assets/wedding-202212/mmexport1671054282228.jpg" alt="外景照片 5" /><figcaption>外景 05</figcaption></figure>
+        <figure><img src="assets/wedding-202212/mmexport1671054285384.jpg" alt="外景照片 6" /><figcaption>外景 06</figcaption></figure>
+        <figure><img src="assets/wedding-202212/mmexport1671054288834.jpg" alt="外景照片 7" /><figcaption>外景 07</figcaption></figure>
+        <figure><img src="assets/wedding-202212/mmexport1671054292406.jpg" alt="外景照片 8" /><figcaption>外景 08</figcaption></figure>
+        <figure><img src="assets/wedding-202212/mmexport1671054295915.jpg" alt="外景照片 9" /><figcaption>外景 09</figcaption></figure>
+        <figure><img src="assets/wedding-202212/mmexport1671054300171.jpg" alt="外景照片 10" /><figcaption>外景 10</figcaption></figure>
+        <figure><img src="assets/wedding-202212/mmexport1671054305545.jpg" alt="外景照片 11" /><figcaption>外景 11</figcaption></figure>
+        <figure><img src="assets/wedding-202212/mmexport1671054308330.jpg" alt="外景照片 12" /><figcaption>外景 12</figcaption></figure>
+        <figure><img src="assets/wedding-202212/mmexport1671054311561.jpg" alt="外景照片 13" /><figcaption>外景 13</figcaption></figure>
+        <figure><img src="assets/wedding-202212/mmexport1671054314839.jpg" alt="外景照片 14" /><figcaption>外景 14</figcaption></figure>
+        <figure><img src="assets/wedding-202212/mmexport1671054318425.jpg" alt="外景照片 15" /><figcaption>外景 15</figcaption></figure>
+        <figure><img src="assets/wedding-202212/mmexport1671054322076.jpg" alt="外景照片 16" /><figcaption>外景 16</figcaption></figure>
+        <figure><img src="assets/wedding-202212/mmexport1668671880944.jpg" alt="补充照片 1" /><figcaption>纪念 01</figcaption></figure>
+        <figure><img src="assets/wedding-202212/mmexport1668671884762.jpg" alt="补充照片 2" /><figcaption>纪念 02</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="section" id="end">
+      <div class="closing">
+        <div class="closing-text">
+          <h2>愿良辰被收藏，也愿日常被珍惜。</h2>
+          <p>2022.12 的这一组照片，记录的是一个开始。往后的很多年，都可以从这一页重新看见当时的心动。</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>2022 涵结婚纪念</span>
+    <span>Made with HTML & CSS</span>
+  </footer>
+</body>
+</html>
