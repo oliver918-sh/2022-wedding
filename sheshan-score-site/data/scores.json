@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-07-21T09:40:06.040Z",
+  "generatedAt": "2026-07-21T10:08:13.667Z",
   "records": [
     {
       "eventId": "2026-06-17|东庄园景",
@@ -47006,6 +47006,671 @@
       "detail": "No location was found in the header or filename."
     },
     {
+      "type": "missing-location",
+      "file": "201108成绩表.xlsx",
+      "detail": "No location was found in the header or filename."
+    },
+    {
+      "type": "missing-location",
+      "file": "201109成绩表.xlsx",
+      "detail": "No location was found in the header or filename."
+    },
+    {
+      "type": "missing-location",
+      "file": "201110成绩表.xlsx",
+      "detail": "No location was found in the header or filename."
+    },
+    {
+      "type": "missing-location",
+      "file": "201111成绩表.xlsx",
+      "detail": "No location was found in the header or filename."
+    },
+    {
+      "type": "missing-location",
+      "file": "201202成绩表.xlsx",
+      "detail": "No location was found in the header or filename."
+    },
+    {
+      "type": "missing-location",
+      "file": "201203成绩.xlsx",
+      "detail": "No location was found in the header or filename."
+    },
+    {
+      "type": "missing-location",
+      "file": "201204成绩.xlsx",
+      "detail": "No location was found in the header or filename."
+    },
+    {
+      "type": "missing-location",
+      "file": "201205成绩.xlsx",
+      "detail": "No location was found in the header or filename."
+    },
+    {
+      "type": "missing-location",
+      "file": "201206成绩.xlsx",
+      "detail": "No location was found in the header or filename."
+    },
+    {
+      "type": "missing-location",
+      "file": "201207成绩.xlsx",
+      "detail": "No location was found in the header or filename."
+    },
+    {
+      "type": "missing-location",
+      "file": "201208成绩.xlsx",
+      "detail": "No location was found in the header or filename."
+    },
+    {
+      "type": "missing-location",
+      "file": "201209成绩.xls",
+      "detail": "No location was found in the header or filename."
+    },
+    {
+      "type": "missing-location",
+      "file": "201210成绩.xls",
+      "detail": "No location was found in the header or filename."
+    },
+    {
+      "type": "missing-location",
+      "file": "20121201成绩.xls",
+      "detail": "No location was found in the header or filename."
+    },
+    {
+      "type": "missing-location",
+      "file": "20130323成绩.xls",
+      "detail": "No location was found in the header or filename."
+    },
+    {
+      "type": "missing-location",
+      "file": "20130420成绩.xlsx",
+      "detail": "No location was found in the header or filename."
+    },
+    {
+      "type": "missing-location",
+      "file": "20130518成绩.xlsx.xls",
+      "detail": "No location was found in the header or filename."
+    },
+    {
+      "type": "missing-location",
+      "file": "20130824成绩.xls",
+      "detail": "No location was found in the header or filename."
+    },
+    {
+      "type": "missing-location",
+      "file": "20130914成绩.xls",
+      "detail": "No location was found in the header or filename."
+    },
+    {
+      "type": "missing-location",
+      "file": "20131122成绩.xls",
+      "detail": "No location was found in the header or filename."
+    },
+    {
+      "type": "missing-location",
+      "file": "20131213成绩.xls",
+      "detail": "No location was found in the header or filename."
+    },
+    {
+      "type": "missing-location",
+      "file": "20140315成绩.xls",
+      "detail": "No location was found in the header or filename."
+    },
+    {
+      "type": "missing-location",
+      "file": "20140418成绩.xlsx",
+      "detail": "No location was found in the header or filename."
+    },
+    {
+      "type": "missing-location",
+      "file": "20140419成绩.xlsx",
+      "detail": "No location was found in the header or filename."
+    },
+    {
+      "type": "missing-location",
+      "file": "20140517成绩.xlsx",
+      "detail": "No location was found in the header or filename."
+    },
+    {
+      "type": "missing-location",
+      "file": "20140719成绩.xlsx",
+      "detail": "No location was found in the header or filename."
+    },
+    {
+      "type": "missing-location",
+      "file": "20140816成绩.xlsx",
+      "detail": "No location was found in the header or filename."
+    },
+    {
+      "type": "missing-location",
+      "file": "20140920成绩.xlsx",
+      "detail": "No location was found in the header or filename."
+    },
+    {
+      "type": "missing-location",
+      "file": "20141220成绩.xlsx",
+      "detail": "No location was found in the header or filename."
+    },
+    {
+      "type": "missing-location",
+      "file": "20150321成绩.xls",
+      "detail": "No location was found in the header or filename."
+    },
+    {
+      "type": "missing-location",
+      "file": "20150620成绩.xls",
+      "detail": "No location was found in the header or filename."
+    },
+    {
+      "type": "missing-location",
+      "file": "20150718成绩.xls",
+      "detail": "No location was found in the header or filename."
+    },
+    {
+      "type": "missing-location",
+      "file": "20150815成绩.xls",
+      "detail": "No location was found in the header or filename."
+    },
+    {
+      "type": "missing-location",
+      "file": "20150919成绩.xls",
+      "detail": "No location was found in the header or filename."
+    },
+    {
+      "type": "parse-error",
+      "file": "20151017超越赛成绩.xls",
+      "detail": "No worksheet containing the 姓名 and Total headers was found."
+    },
+    {
+      "type": "missing-location",
+      "file": "20151017成绩.xls",
+      "detail": "No location was found in the header or filename."
+    },
+    {
+      "type": "parse-error",
+      "file": "20151114超越赛成绩.xls",
+      "detail": "No worksheet containing the 姓名 and Total headers was found."
+    },
+    {
+      "type": "missing-location",
+      "file": "20151114成绩.xls",
+      "detail": "No location was found in the header or filename."
+    },
+    {
+      "type": "parse-error",
+      "file": "20151121超越赛成绩.xlsx",
+      "detail": "No worksheet containing the 姓名 and Total headers was found."
+    },
+    {
+      "type": "missing-location",
+      "file": "20151121成绩.xls",
+      "detail": "No location was found in the header or filename."
+    },
+    {
+      "type": "missing-location",
+      "file": "20151219成绩.xls",
+      "detail": "No location was found in the header or filename."
+    },
+    {
+      "type": "missing-location",
+      "file": "20160326成绩.xls",
+      "detail": "No location was found in the header or filename."
+    },
+    {
+      "type": "missing-location",
+      "file": "20160415成绩.xls",
+      "detail": "No location was found in the header or filename."
+    },
+    {
+      "type": "missing-location",
+      "file": "20161015成绩.xlsx",
+      "detail": "No location was found in the header or filename."
+    },
+    {
+      "type": "missing-location",
+      "file": "20161105成绩.xlsx",
+      "detail": "No location was found in the header or filename."
+    },
+    {
+      "type": "missing-location",
+      "file": "20180317成绩.xls",
+      "detail": "No location was found in the header or filename."
+    },
+    {
+      "type": "missing-location",
+      "file": "20180421成绩.xls",
+      "detail": "No location was found in the header or filename."
+    },
+    {
+      "type": "missing-location",
+      "file": "20180519成绩.xls",
+      "detail": "No location was found in the header or filename."
+    },
+    {
+      "type": "date-mismatch",
+      "file": "20191019成绩.xlsx",
+      "detail": "Filename date 2019-10-19 does not match worksheet date(s): 2019-11-09."
+    },
+    {
+      "type": "missing-location",
+      "file": "20191019成绩.xlsx",
+      "detail": "No location was found in the header or filename."
+    },
+    {
+      "type": "date-mismatch",
+      "file": "20200516成绩.xlsx",
+      "detail": "Filename date 2020-05-16 does not match worksheet date(s): 2019-12-13."
+    },
+    {
+      "type": "missing-location",
+      "file": "20200516成绩.xlsx",
+      "detail": "No location was found in the header or filename."
+    },
+    {
+      "type": "date-mismatch",
+      "file": "20200620成绩.xlsx",
+      "detail": "Filename date 2020-06-20 does not match worksheet date(s): 2019-12-13."
+    },
+    {
+      "type": "missing-location",
+      "file": "20200620成绩.xlsx",
+      "detail": "No location was found in the header or filename."
+    },
+    {
+      "type": "date-mismatch",
+      "file": "20200718成绩.xlsx",
+      "detail": "Filename date 2020-07-18 does not match worksheet date(s): 2019-12-13."
+    },
+    {
+      "type": "missing-location",
+      "file": "20200718成绩.xlsx",
+      "detail": "No location was found in the header or filename."
+    },
+    {
+      "type": "date-mismatch",
+      "file": "20200814成绩.xlsx",
+      "detail": "Filename date 2020-08-14 does not match worksheet date(s): 2019-12-13."
+    },
+    {
+      "type": "missing-location",
+      "file": "20200814成绩.xlsx",
+      "detail": "No location was found in the header or filename."
+    },
+    {
+      "type": "missing-location",
+      "file": "20200815成绩.xlsx",
+      "detail": "No location was found in the header or filename."
+    },
+    {
+      "type": "missing-location",
+      "file": "20200919成绩.xlsx",
+      "detail": "No location was found in the header or filename."
+    },
+    {
+      "type": "date-mismatch",
+      "file": "20201120成绩.xlsx",
+      "detail": "Filename date 2020-11-20 does not match worksheet date(s): 2019-12-13, 2020-11-21."
+    },
+    {
+      "type": "missing-location",
+      "file": "20201120成绩.xlsx",
+      "detail": "No location was found in the header or filename."
+    },
+    {
+      "type": "missing-location",
+      "file": "20201219成绩.xlsx",
+      "detail": "No location was found in the header or filename."
+    },
+    {
+      "type": "date-mismatch",
+      "file": "20210115海中海成绩.xlsx",
+      "detail": "Filename date 2021-01-15 does not match worksheet date(s): 2019-12-13, 2021-01-14."
+    },
+    {
+      "type": "missing-location",
+      "file": "20210416成绩.xlsx",
+      "detail": "No location was found in the header or filename."
+    },
+    {
+      "type": "missing-location",
+      "file": "20210417成绩.xlsx",
+      "detail": "No location was found in the header or filename."
+    },
+    {
+      "type": "missing-location",
+      "file": "20210515成绩.xlsx",
+      "detail": "No location was found in the header or filename."
+    },
+    {
+      "type": "missing-location",
+      "file": "20210619成绩.xlsx",
+      "detail": "No location was found in the header or filename."
+    },
+    {
+      "type": "missing-location",
+      "file": "20210716成绩.xlsx",
+      "detail": "No location was found in the header or filename."
+    },
+    {
+      "type": "date-mismatch",
+      "file": "20210717成绩.xlsx",
+      "detail": "Filename date 2021-07-17 does not match worksheet date(s): 2019-12-13, 2021-07-16."
+    },
+    {
+      "type": "missing-location",
+      "file": "20210717成绩.xlsx",
+      "detail": "No location was found in the header or filename."
+    },
+    {
+      "type": "missing-location",
+      "file": "20210821成绩.xlsx",
+      "detail": "No location was found in the header or filename."
+    },
+    {
+      "type": "missing-location",
+      "file": "20210918成绩.xlsx",
+      "detail": "No location was found in the header or filename."
+    },
+    {
+      "type": "missing-location",
+      "file": "20211009成绩.xlsx",
+      "detail": "No location was found in the header or filename."
+    },
+    {
+      "type": "missing-location",
+      "file": "20211120成绩.xlsx",
+      "detail": "No location was found in the header or filename."
+    },
+    {
+      "type": "missing-location",
+      "file": "20211218成绩.xlsx",
+      "detail": "No location was found in the header or filename."
+    },
+    {
+      "type": "missing-location",
+      "file": "20220218成绩.xlsx",
+      "detail": "No location was found in the header or filename."
+    },
+    {
+      "type": "missing-location",
+      "file": "20220617成绩.xlsx",
+      "detail": "No location was found in the header or filename."
+    },
+    {
+      "type": "missing-location",
+      "file": "20220716成绩.xlsx",
+      "detail": "No location was found in the header or filename."
+    },
+    {
+      "type": "missing-location",
+      "file": "20230715成绩.xlsx",
+      "detail": "No location was found in the header or filename."
+    },
+    {
+      "type": "missing-location",
+      "file": "20250618成绩.xlsx",
+      "detail": "No location was found in the header or filename."
+    },
+    {
+      "type": "date-mismatch",
+      "file": "20251015成绩.xlsx",
+      "detail": "Filename date 2025-10-15 does not match worksheet date(s): 2019-12-13."
+    },
+    {
+      "type": "missing-location",
+      "file": "20251015成绩.xlsx",
+      "detail": "No location was found in the header or filename."
+    },
+    {
+      "type": "duplicate-event",
+      "file": "[20150418金沙湾乡村俱乐部] 20150418成绩.xls",
+      "detail": "Duplicate 2015-04-18 / 常州金沙湾 / 赖志培; kept 20150418成绩.xls."
+    },
+    {
+      "type": "duplicate-event",
+      "file": "[20150418金沙湾乡村俱乐部] 20150418成绩.xls",
+      "detail": "Duplicate 2015-04-18 / 常州金沙湾 / Michael陈; kept 20150418成绩.xls."
+    },
+    {
+      "type": "duplicate-event",
+      "file": "[20150418金沙湾乡村俱乐部] 20150418成绩.xls",
+      "detail": "Duplicate 2015-04-18 / 常州金沙湾 / 王裕民; kept 20150418成绩.xls."
+    },
+    {
+      "type": "duplicate-event",
+      "file": "[20150418金沙湾乡村俱乐部] 20150418成绩.xls",
+      "detail": "Duplicate 2015-04-18 / 常州金沙湾 / 张远航; kept 20150418成绩.xls."
+    },
+    {
+      "type": "duplicate-event",
+      "file": "[20150418金沙湾乡村俱乐部] 20150418成绩.xls",
+      "detail": "Duplicate 2015-04-18 / 常州金沙湾 / 陈保郎; kept 20150418成绩.xls."
+    },
+    {
+      "type": "duplicate-event",
+      "file": "[20150418金沙湾乡村俱乐部] 20150418成绩.xls",
+      "detail": "Duplicate 2015-04-18 / 常州金沙湾 / 富国平; kept 20150418成绩.xls."
+    },
+    {
+      "type": "duplicate-event",
+      "file": "[20150418金沙湾乡村俱乐部] 20150418成绩.xls",
+      "detail": "Duplicate 2015-04-18 / 常州金沙湾 / 林锦煌; kept 20150418成绩.xls."
+    },
+    {
+      "type": "duplicate-event",
+      "file": "[20150418金沙湾乡村俱乐部] 20150418成绩.xls",
+      "detail": "Duplicate 2015-04-18 / 常州金沙湾 / 潘斌; kept 20150418成绩.xls."
+    },
+    {
+      "type": "duplicate-event",
+      "file": "[20150418金沙湾乡村俱乐部] 20150418成绩.xls",
+      "detail": "Duplicate 2015-04-18 / 常州金沙湾 / 叶兴长; kept 20150418成绩.xls."
+    },
+    {
+      "type": "duplicate-event",
+      "file": "[20150418金沙湾乡村俱乐部] 20150418成绩.xls",
+      "detail": "Duplicate 2015-04-18 / 常州金沙湾 / 黄天霁; kept 20150418成绩.xls."
+    },
+    {
+      "type": "duplicate-event",
+      "file": "[20150418金沙湾乡村俱乐部] 20150418成绩.xls",
+      "detail": "Duplicate 2015-04-18 / 常州金沙湾 / 王钢; kept 20150418成绩.xls."
+    },
+    {
+      "type": "duplicate-event",
+      "file": "[20150418金沙湾乡村俱乐部] 20150418成绩.xls",
+      "detail": "Duplicate 2015-04-18 / 常州金沙湾 / 俞东雷; kept 20150418成绩.xls."
+    },
+    {
+      "type": "duplicate-event",
+      "file": "[20150418金沙湾乡村俱乐部] 20150418成绩.xls",
+      "detail": "Duplicate 2015-04-18 / 常州金沙湾 / 凌银华; kept 20150418成绩.xls."
+    },
+    {
+      "type": "duplicate-event",
+      "file": "[20150418金沙湾乡村俱乐部] 20150418成绩.xls",
+      "detail": "Duplicate 2015-04-18 / 常州金沙湾 / 田大弘; kept 20150418成绩.xls."
+    },
+    {
+      "type": "duplicate-event",
+      "file": "[20150418金沙湾乡村俱乐部] 20150418成绩.xls",
+      "detail": "Duplicate 2015-04-18 / 常州金沙湾 / 钟方盛; kept 20150418成绩.xls."
+    },
+    {
+      "type": "duplicate-event",
+      "file": "[20150418金沙湾乡村俱乐部] 20150418成绩.xls",
+      "detail": "Duplicate 2015-04-18 / 常州金沙湾 / 陈昆镇; kept 20150418成绩.xls."
+    },
+    {
+      "type": "duplicate-event",
+      "file": "[20150418金沙湾乡村俱乐部] 20150418成绩.xls",
+      "detail": "Duplicate 2015-04-18 / 常州金沙湾 / 张桂勇; kept 20150418成绩.xls."
+    },
+    {
+      "type": "duplicate-event",
+      "file": "[20150418金沙湾乡村俱乐部] 20150418成绩.xls",
+      "detail": "Duplicate 2015-04-18 / 常州金沙湾 / 蒋宝禄; kept 20150418成绩.xls."
+    },
+    {
+      "type": "duplicate-event",
+      "file": "[20150418金沙湾乡村俱乐部] 20150418成绩.xls",
+      "detail": "Duplicate 2015-04-18 / 常州金沙湾 / 李桐; kept 20150418成绩.xls."
+    },
+    {
+      "type": "duplicate-event",
+      "file": "[20150418金沙湾乡村俱乐部] 20150418成绩.xls",
+      "detail": "Duplicate 2015-04-18 / 常州金沙湾 / 薛立功; kept 20150418成绩.xls."
+    },
+    {
+      "type": "duplicate-event",
+      "file": "[20150418金沙湾乡村俱乐部] 20150418成绩.xls",
+      "detail": "Duplicate 2015-04-18 / 常州金沙湾 / 周世淙; kept 20150418成绩.xls."
+    },
+    {
+      "type": "duplicate-event",
+      "file": "[20150418金沙湾乡村俱乐部] 20150418成绩.xls",
+      "detail": "Duplicate 2015-04-18 / 常州金沙湾 / 朱德宇; kept 20150418成绩.xls."
+    },
+    {
+      "type": "duplicate-event",
+      "file": "[20150418金沙湾乡村俱乐部] 20150418成绩.xls",
+      "detail": "Duplicate 2015-04-18 / 常州金沙湾 / 齐方; kept 20150418成绩.xls."
+    },
+    {
+      "type": "duplicate-event",
+      "file": "[20150418金沙湾乡村俱乐部] 20150418成绩.xls",
+      "detail": "Duplicate 2015-04-18 / 常州金沙湾 / 李嘉政; kept 20150418成绩.xls."
+    },
+    {
+      "type": "duplicate-event",
+      "file": "[20150418金沙湾乡村俱乐部] 20150418成绩.xls",
+      "detail": "Duplicate 2015-04-18 / 常州金沙湾 / 郭彪; kept 20150418成绩.xls."
+    },
+    {
+      "type": "duplicate-event",
+      "file": "[20150418金沙湾乡村俱乐部] 20150418成绩.xls",
+      "detail": "Duplicate 2015-04-18 / 常州金沙湾 / 林紫书; kept 20150418成绩.xls."
+    },
+    {
+      "type": "duplicate-event",
+      "file": "[20150418金沙湾乡村俱乐部] 20150418成绩.xls",
+      "detail": "Duplicate 2015-04-18 / 常州金沙湾 / 乔文骏; kept 20150418成绩.xls."
+    },
+    {
+      "type": "duplicate-event",
+      "file": "20230921成绩.xlsx",
+      "detail": "Duplicate 2023-09-21 / 旗忠 / 王裕民; kept [20230921旗忠] 20230921成绩.xlsx."
+    },
+    {
+      "type": "duplicate-event",
+      "file": "20230921成绩.xlsx",
+      "detail": "Duplicate 2023-09-21 / 旗忠 / 富国平; kept [20230921旗忠] 20230921成绩.xlsx."
+    },
+    {
+      "type": "duplicate-event",
+      "file": "20230921成绩.xlsx",
+      "detail": "Duplicate 2023-09-21 / 旗忠 / 林锦煌; kept [20230921旗忠] 20230921成绩.xlsx."
+    },
+    {
+      "type": "duplicate-event",
+      "file": "20230921成绩.xlsx",
+      "detail": "Duplicate 2023-09-21 / 旗忠 / 叶兴长; kept [20230921旗忠] 20230921成绩.xlsx."
+    },
+    {
+      "type": "duplicate-event",
+      "file": "20230921成绩.xlsx",
+      "detail": "Duplicate 2023-09-21 / 旗忠 / 黄天霁; kept [20230921旗忠] 20230921成绩.xlsx."
+    },
+    {
+      "type": "duplicate-event",
+      "file": "20230921成绩.xlsx",
+      "detail": "Duplicate 2023-09-21 / 旗忠 / 王钢; kept [20230921旗忠] 20230921成绩.xlsx."
+    },
+    {
+      "type": "duplicate-event",
+      "file": "20230921成绩.xlsx",
+      "detail": "Duplicate 2023-09-21 / 旗忠 / 俞东雷; kept [20230921旗忠] 20230921成绩.xlsx."
+    },
+    {
+      "type": "duplicate-event",
+      "file": "20230921成绩.xlsx",
+      "detail": "Duplicate 2023-09-21 / 旗忠 / 凌银华; kept [20230921旗忠] 20230921成绩.xlsx."
+    },
+    {
+      "type": "duplicate-event",
+      "file": "20230921成绩.xlsx",
+      "detail": "Duplicate 2023-09-21 / 旗忠 / 田大弘; kept [20230921旗忠] 20230921成绩.xlsx."
+    },
+    {
+      "type": "duplicate-event",
+      "file": "20230921成绩.xlsx",
+      "detail": "Duplicate 2023-09-21 / 旗忠 / 钟方盛; kept [20230921旗忠] 20230921成绩.xlsx."
+    },
+    {
+      "type": "duplicate-event",
+      "file": "20230921成绩.xlsx",
+      "detail": "Duplicate 2023-09-21 / 旗忠 / 蒋宝禄; kept [20230921旗忠] 20230921成绩.xlsx."
+    },
+    {
+      "type": "duplicate-event",
+      "file": "20230921成绩.xlsx",
+      "detail": "Duplicate 2023-09-21 / 旗忠 / 李桐; kept [20230921旗忠] 20230921成绩.xlsx."
+    },
+    {
+      "type": "duplicate-event",
+      "file": "20230921成绩.xlsx",
+      "detail": "Duplicate 2023-09-21 / 旗忠 / 朱德宇; kept [20230921旗忠] 20230921成绩.xlsx."
+    },
+    {
+      "type": "duplicate-event",
+      "file": "20230921成绩.xlsx",
+      "detail": "Duplicate 2023-09-21 / 旗忠 / 齐方; kept [20230921旗忠] 20230921成绩.xlsx."
+    },
+    {
+      "type": "duplicate-event",
+      "file": "20230921成绩.xlsx",
+      "detail": "Duplicate 2023-09-21 / 旗忠 / 李嘉政; kept [20230921旗忠] 20230921成绩.xlsx."
+    },
+    {
+      "type": "duplicate-event",
+      "file": "20230921成绩.xlsx",
+      "detail": "Duplicate 2023-09-21 / 旗忠 / 郭彪; kept [20230921旗忠] 20230921成绩.xlsx."
+    },
+    {
+      "type": "duplicate-event",
+      "file": "20230921成绩.xlsx",
+      "detail": "Duplicate 2023-09-21 / 旗忠 / 冯晓斌; kept [20230921旗忠] 20230921成绩.xlsx."
+    },
+    {
+      "type": "duplicate-event",
+      "file": "20230921成绩.xlsx",
+      "detail": "Duplicate 2023-09-21 / 旗忠 / 罗仕信; kept [20230921旗忠] 20230921成绩.xlsx."
+    },
+    {
+      "type": "duplicate-event",
+      "file": "20230921成绩.xlsx",
+      "detail": "Duplicate 2023-09-21 / 旗忠 / 朱洪文; kept [20230921旗忠] 20230921成绩.xlsx."
+    },
+    {
+      "type": "duplicate-event",
+      "file": "20230921成绩.xlsx",
+      "detail": "Duplicate 2023-09-21 / 旗忠 / 余海峰; kept [20230921旗忠] 20230921成绩.xlsx."
+    },
+    {
+      "type": "duplicate-event",
+      "file": "20230921成绩.xlsx",
+      "detail": "Duplicate 2023-09-21 / 旗忠 / 沈高平; kept [20230921旗忠] 20230921成绩.xlsx."
+    },
+    {
+      "type": "duplicate-event",
+      "file": "20230921成绩.xlsx",
+      "detail": "Duplicate 2023-09-21 / 旗忠 / 汤强; kept [20230921旗忠] 20230921成绩.xlsx."
+    },
+    {
+      "type": "duplicate-event",
+      "file": "20230921成绩.xlsx",
+      "detail": "Duplicate 2023-09-21 / 旗忠 / 乔文骏; kept [20230921旗忠] 20230921成绩.xlsx."
+    },
+    {
       "type": "duplicate-event",
       "file": "[Score] 201108成绩表.xlsx",
       "detail": "Duplicate 2011-08-27 / (missing location) / 赖志培; kept 201108成绩表.xlsx."
@@ -47124,11 +47789,6 @@
       "type": "duplicate-event",
       "file": "[Score] 201108成绩表.xlsx",
       "detail": "Duplicate 2011-08-27 / (missing location) / 张桂勇; kept 201108成绩表.xlsx."
-    },
-    {
-      "type": "missing-location",
-      "file": "201108成绩表.xlsx",
-      "detail": "No location was found in the header or filename."
     },
     {
       "type": "duplicate-event",
@@ -47251,11 +47911,6 @@
       "detail": "Duplicate 2011-09-17 / (missing location) / 张桂勇; kept 201109成绩表.xlsx."
     },
     {
-      "type": "missing-location",
-      "file": "201109成绩表.xlsx",
-      "detail": "No location was found in the header or filename."
-    },
-    {
       "type": "duplicate-event",
       "file": "[Score] 201110成绩表.xlsx",
       "detail": "Duplicate 2011-10-15 / (missing location) / 赖志培; kept 201110成绩表.xlsx."
@@ -47374,11 +48029,6 @@
       "type": "duplicate-event",
       "file": "[Score] 201110成绩表.xlsx",
       "detail": "Duplicate 2011-10-15 / (missing location) / 张桂勇; kept 201110成绩表.xlsx."
-    },
-    {
-      "type": "missing-location",
-      "file": "201110成绩表.xlsx",
-      "detail": "No location was found in the header or filename."
     },
     {
       "type": "duplicate-event",
@@ -47501,11 +48151,6 @@
       "detail": "Duplicate 2011-11-15 / (missing location) / 张桂勇; kept 201111成绩表.xlsx."
     },
     {
-      "type": "missing-location",
-      "file": "201111成绩表.xlsx",
-      "detail": "No location was found in the header or filename."
-    },
-    {
       "type": "duplicate-event",
       "file": "[Score] 201202成绩表.xlsx",
       "detail": "Duplicate 2012-02-18 / (missing location) / 赖志培; kept 201202成绩表.xlsx."
@@ -47624,11 +48269,6 @@
       "type": "duplicate-event",
       "file": "[Score] 201202成绩表.xlsx",
       "detail": "Duplicate 2012-02-18 / (missing location) / 张桂勇; kept 201202成绩表.xlsx."
-    },
-    {
-      "type": "missing-location",
-      "file": "201202成绩表.xlsx",
-      "detail": "No location was found in the header or filename."
     },
     {
       "type": "duplicate-event",
@@ -47751,11 +48391,6 @@
       "detail": "Duplicate 2012-03-17 / (missing location) / 张桂勇; kept 201203成绩.xlsx."
     },
     {
-      "type": "missing-location",
-      "file": "201203成绩.xlsx",
-      "detail": "No location was found in the header or filename."
-    },
-    {
       "type": "duplicate-event",
       "file": "[Score] 201204成绩.xlsx",
       "detail": "Duplicate 2012-04-21 / (missing location) / 赖志培; kept 201204成绩.xlsx."
@@ -47874,11 +48509,6 @@
       "type": "duplicate-event",
       "file": "[Score] 201204成绩.xlsx",
       "detail": "Duplicate 2012-04-21 / (missing location) / 张桂勇; kept 201204成绩.xlsx."
-    },
-    {
-      "type": "missing-location",
-      "file": "201204成绩.xlsx",
-      "detail": "No location was found in the header or filename."
     },
     {
       "type": "duplicate-event",
@@ -48009,16 +48639,6 @@
       "type": "duplicate-event",
       "file": "[Score] 201205成绩.xlsx",
       "detail": "Duplicate 2012-05-19 / (missing location) / 李桐; kept 201205成绩.xlsx."
-    },
-    {
-      "type": "missing-location",
-      "file": "201205成绩.xlsx",
-      "detail": "No location was found in the header or filename."
-    },
-    {
-      "type": "missing-location",
-      "file": "201206成绩.xlsx",
-      "detail": "No location was found in the header or filename."
     },
     {
       "type": "duplicate-event",
@@ -48156,11 +48776,6 @@
       "detail": "Duplicate 2012-07-21 / (missing location) / 薛立功; kept 201207成绩.xlsx."
     },
     {
-      "type": "missing-location",
-      "file": "201207成绩.xlsx",
-      "detail": "No location was found in the header or filename."
-    },
-    {
       "type": "duplicate-event",
       "file": "[Score] 201208成绩.xlsx",
       "detail": "Duplicate 2012-08-04 / (missing location) / 赖志培; kept 201208成绩.xlsx."
@@ -48296,11 +48911,6 @@
       "detail": "Duplicate 2012-08-04 / (missing location) / 薛立功; kept 201208成绩.xlsx."
     },
     {
-      "type": "missing-location",
-      "file": "201208成绩.xlsx",
-      "detail": "No location was found in the header or filename."
-    },
-    {
       "type": "duplicate-event",
       "file": "[Score] 201209成绩.xls",
       "detail": "Duplicate 2012-09-14 / (missing location) / 赖志培; kept 201209成绩.xls."
@@ -48421,11 +49031,6 @@
       "detail": "Duplicate 2012-09-14 / (missing location) / 齐方; kept 201209成绩.xls."
     },
     {
-      "type": "missing-location",
-      "file": "201209成绩.xls",
-      "detail": "No location was found in the header or filename."
-    },
-    {
       "type": "duplicate-event",
       "file": "[Score] 201210成绩.xls",
       "detail": "Duplicate 2012-10-20 / (missing location) / 赖志培; kept 201210成绩.xls."
@@ -48539,11 +49144,6 @@
       "type": "duplicate-event",
       "file": "[Score] 201210成绩.xls",
       "detail": "Duplicate 2012-10-20 / (missing location) / 齐方; kept 201210成绩.xls."
-    },
-    {
-      "type": "missing-location",
-      "file": "201210成绩.xls",
-      "detail": "No location was found in the header or filename."
     },
     {
       "type": "duplicate-event",
@@ -48781,86 +49381,6 @@
       "detail": "Duplicate 2012-12-01 / (missing location) / 李嘉政; kept 20121201成绩.xls."
     },
     {
-      "type": "missing-location",
-      "file": "20121201成绩.xls",
-      "detail": "No location was found in the header or filename."
-    },
-    {
-      "type": "missing-location",
-      "file": "20130323成绩.xls",
-      "detail": "No location was found in the header or filename."
-    },
-    {
-      "type": "missing-location",
-      "file": "20130420成绩.xlsx",
-      "detail": "No location was found in the header or filename."
-    },
-    {
-      "type": "missing-location",
-      "file": "20130518成绩.xlsx.xls",
-      "detail": "No location was found in the header or filename."
-    },
-    {
-      "type": "missing-location",
-      "file": "20130824成绩.xls",
-      "detail": "No location was found in the header or filename."
-    },
-    {
-      "type": "missing-location",
-      "file": "20130914成绩.xls",
-      "detail": "No location was found in the header or filename."
-    },
-    {
-      "type": "missing-location",
-      "file": "20131122成绩.xls",
-      "detail": "No location was found in the header or filename."
-    },
-    {
-      "type": "missing-location",
-      "file": "20131213成绩.xls",
-      "detail": "No location was found in the header or filename."
-    },
-    {
-      "type": "missing-location",
-      "file": "20140315成绩.xls",
-      "detail": "No location was found in the header or filename."
-    },
-    {
-      "type": "missing-location",
-      "file": "20140418成绩.xlsx",
-      "detail": "No location was found in the header or filename."
-    },
-    {
-      "type": "missing-location",
-      "file": "20140419成绩.xlsx",
-      "detail": "No location was found in the header or filename."
-    },
-    {
-      "type": "missing-location",
-      "file": "20140517成绩.xlsx",
-      "detail": "No location was found in the header or filename."
-    },
-    {
-      "type": "missing-location",
-      "file": "20140719成绩.xlsx",
-      "detail": "No location was found in the header or filename."
-    },
-    {
-      "type": "missing-location",
-      "file": "20140816成绩.xlsx",
-      "detail": "No location was found in the header or filename."
-    },
-    {
-      "type": "missing-location",
-      "file": "20140920成绩.xlsx",
-      "detail": "No location was found in the header or filename."
-    },
-    {
-      "type": "missing-location",
-      "file": "20141220成绩.xlsx",
-      "detail": "No location was found in the header or filename."
-    },
-    {
       "type": "duplicate-event",
       "file": "20150321成绩.xls",
       "detail": "Duplicate 2015-03-21 / (missing location) / 赖志培; kept 20150321成绩.xls."
@@ -48886,199 +49406,9 @@
       "detail": "Duplicate 2015-03-21 / (missing location) / 富国平; kept 20150321成绩.xls."
     },
     {
-      "type": "missing-location",
-      "file": "20150321成绩.xls",
-      "detail": "No location was found in the header or filename."
-    },
-    {
-      "type": "duplicate-event",
-      "file": "[20150418金沙湾乡村俱乐部] 20150418成绩.xls",
-      "detail": "Duplicate 2015-04-18 / 常州金沙湾 / 赖志培; kept 20150418成绩.xls."
-    },
-    {
-      "type": "duplicate-event",
-      "file": "[20150418金沙湾乡村俱乐部] 20150418成绩.xls",
-      "detail": "Duplicate 2015-04-18 / 常州金沙湾 / Michael陈; kept 20150418成绩.xls."
-    },
-    {
-      "type": "duplicate-event",
-      "file": "[20150418金沙湾乡村俱乐部] 20150418成绩.xls",
-      "detail": "Duplicate 2015-04-18 / 常州金沙湾 / 王裕民; kept 20150418成绩.xls."
-    },
-    {
-      "type": "duplicate-event",
-      "file": "[20150418金沙湾乡村俱乐部] 20150418成绩.xls",
-      "detail": "Duplicate 2015-04-18 / 常州金沙湾 / 张远航; kept 20150418成绩.xls."
-    },
-    {
-      "type": "duplicate-event",
-      "file": "[20150418金沙湾乡村俱乐部] 20150418成绩.xls",
-      "detail": "Duplicate 2015-04-18 / 常州金沙湾 / 陈保郎; kept 20150418成绩.xls."
-    },
-    {
-      "type": "duplicate-event",
-      "file": "[20150418金沙湾乡村俱乐部] 20150418成绩.xls",
-      "detail": "Duplicate 2015-04-18 / 常州金沙湾 / 富国平; kept 20150418成绩.xls."
-    },
-    {
-      "type": "duplicate-event",
-      "file": "[20150418金沙湾乡村俱乐部] 20150418成绩.xls",
-      "detail": "Duplicate 2015-04-18 / 常州金沙湾 / 林锦煌; kept 20150418成绩.xls."
-    },
-    {
-      "type": "duplicate-event",
-      "file": "[20150418金沙湾乡村俱乐部] 20150418成绩.xls",
-      "detail": "Duplicate 2015-04-18 / 常州金沙湾 / 潘斌; kept 20150418成绩.xls."
-    },
-    {
-      "type": "duplicate-event",
-      "file": "[20150418金沙湾乡村俱乐部] 20150418成绩.xls",
-      "detail": "Duplicate 2015-04-18 / 常州金沙湾 / 叶兴长; kept 20150418成绩.xls."
-    },
-    {
-      "type": "duplicate-event",
-      "file": "[20150418金沙湾乡村俱乐部] 20150418成绩.xls",
-      "detail": "Duplicate 2015-04-18 / 常州金沙湾 / 黄天霁; kept 20150418成绩.xls."
-    },
-    {
-      "type": "duplicate-event",
-      "file": "[20150418金沙湾乡村俱乐部] 20150418成绩.xls",
-      "detail": "Duplicate 2015-04-18 / 常州金沙湾 / 王钢; kept 20150418成绩.xls."
-    },
-    {
-      "type": "duplicate-event",
-      "file": "[20150418金沙湾乡村俱乐部] 20150418成绩.xls",
-      "detail": "Duplicate 2015-04-18 / 常州金沙湾 / 俞东雷; kept 20150418成绩.xls."
-    },
-    {
-      "type": "duplicate-event",
-      "file": "[20150418金沙湾乡村俱乐部] 20150418成绩.xls",
-      "detail": "Duplicate 2015-04-18 / 常州金沙湾 / 凌银华; kept 20150418成绩.xls."
-    },
-    {
-      "type": "duplicate-event",
-      "file": "[20150418金沙湾乡村俱乐部] 20150418成绩.xls",
-      "detail": "Duplicate 2015-04-18 / 常州金沙湾 / 田大弘; kept 20150418成绩.xls."
-    },
-    {
-      "type": "duplicate-event",
-      "file": "[20150418金沙湾乡村俱乐部] 20150418成绩.xls",
-      "detail": "Duplicate 2015-04-18 / 常州金沙湾 / 钟方盛; kept 20150418成绩.xls."
-    },
-    {
-      "type": "duplicate-event",
-      "file": "[20150418金沙湾乡村俱乐部] 20150418成绩.xls",
-      "detail": "Duplicate 2015-04-18 / 常州金沙湾 / 陈昆镇; kept 20150418成绩.xls."
-    },
-    {
-      "type": "duplicate-event",
-      "file": "[20150418金沙湾乡村俱乐部] 20150418成绩.xls",
-      "detail": "Duplicate 2015-04-18 / 常州金沙湾 / 张桂勇; kept 20150418成绩.xls."
-    },
-    {
-      "type": "duplicate-event",
-      "file": "[20150418金沙湾乡村俱乐部] 20150418成绩.xls",
-      "detail": "Duplicate 2015-04-18 / 常州金沙湾 / 蒋宝禄; kept 20150418成绩.xls."
-    },
-    {
-      "type": "duplicate-event",
-      "file": "[20150418金沙湾乡村俱乐部] 20150418成绩.xls",
-      "detail": "Duplicate 2015-04-18 / 常州金沙湾 / 李桐; kept 20150418成绩.xls."
-    },
-    {
-      "type": "duplicate-event",
-      "file": "[20150418金沙湾乡村俱乐部] 20150418成绩.xls",
-      "detail": "Duplicate 2015-04-18 / 常州金沙湾 / 薛立功; kept 20150418成绩.xls."
-    },
-    {
-      "type": "duplicate-event",
-      "file": "[20150418金沙湾乡村俱乐部] 20150418成绩.xls",
-      "detail": "Duplicate 2015-04-18 / 常州金沙湾 / 周世淙; kept 20150418成绩.xls."
-    },
-    {
-      "type": "duplicate-event",
-      "file": "[20150418金沙湾乡村俱乐部] 20150418成绩.xls",
-      "detail": "Duplicate 2015-04-18 / 常州金沙湾 / 朱德宇; kept 20150418成绩.xls."
-    },
-    {
-      "type": "duplicate-event",
-      "file": "[20150418金沙湾乡村俱乐部] 20150418成绩.xls",
-      "detail": "Duplicate 2015-04-18 / 常州金沙湾 / 齐方; kept 20150418成绩.xls."
-    },
-    {
-      "type": "duplicate-event",
-      "file": "[20150418金沙湾乡村俱乐部] 20150418成绩.xls",
-      "detail": "Duplicate 2015-04-18 / 常州金沙湾 / 李嘉政; kept 20150418成绩.xls."
-    },
-    {
-      "type": "duplicate-event",
-      "file": "[20150418金沙湾乡村俱乐部] 20150418成绩.xls",
-      "detail": "Duplicate 2015-04-18 / 常州金沙湾 / 郭彪; kept 20150418成绩.xls."
-    },
-    {
-      "type": "duplicate-event",
-      "file": "[20150418金沙湾乡村俱乐部] 20150418成绩.xls",
-      "detail": "Duplicate 2015-04-18 / 常州金沙湾 / 林紫书; kept 20150418成绩.xls."
-    },
-    {
-      "type": "duplicate-event",
-      "file": "[20150418金沙湾乡村俱乐部] 20150418成绩.xls",
-      "detail": "Duplicate 2015-04-18 / 常州金沙湾 / 乔文骏; kept 20150418成绩.xls."
-    },
-    {
-      "type": "missing-location",
-      "file": "20150620成绩.xls",
-      "detail": "No location was found in the header or filename."
-    },
-    {
-      "type": "missing-location",
-      "file": "20150718成绩.xls",
-      "detail": "No location was found in the header or filename."
-    },
-    {
-      "type": "missing-location",
-      "file": "20150815成绩.xls",
-      "detail": "No location was found in the header or filename."
-    },
-    {
-      "type": "missing-location",
-      "file": "20150919成绩.xls",
-      "detail": "No location was found in the header or filename."
-    },
-    {
-      "type": "parse-error",
-      "file": "20151017超越赛成绩.xls",
-      "detail": "No worksheet containing the 姓名 and Total headers was found."
-    },
-    {
-      "type": "missing-location",
-      "file": "20151017成绩.xls",
-      "detail": "No location was found in the header or filename."
-    },
-    {
-      "type": "parse-error",
-      "file": "20151114超越赛成绩.xls",
-      "detail": "No worksheet containing the 姓名 and Total headers was found."
-    },
-    {
-      "type": "missing-location",
-      "file": "20151114成绩.xls",
-      "detail": "No location was found in the header or filename."
-    },
-    {
-      "type": "parse-error",
-      "file": "20151121超越赛成绩.xlsx",
-      "detail": "No worksheet containing the 姓名 and Total headers was found."
-    },
-    {
       "type": "duplicate-event",
       "file": "20151121成绩.xls",
-      "detail": "Duplicate 2015-11-21 / (missing location) / 李桐; kept 20151121成绩.xls."
-    },
-    {
-      "type": "duplicate-event",
-      "file": "20151121成绩.xls",
-      "detail": "Duplicate 2015-11-21 / (missing location) / 王钢; kept 20151121成绩.xls."
+      "detail": "Duplicate 2015-11-21 / (missing location) / Michael陈; kept 20151121成绩.xls."
     },
     {
       "type": "duplicate-event",
@@ -49088,32 +49418,17 @@
     {
       "type": "duplicate-event",
       "file": "20151121成绩.xls",
-      "detail": "Duplicate 2015-11-21 / (missing location) / 林紫书; kept 20151121成绩.xls."
+      "detail": "Duplicate 2015-11-21 / (missing location) / 王钢; kept 20151121成绩.xls."
     },
     {
       "type": "duplicate-event",
       "file": "20151121成绩.xls",
-      "detail": "Duplicate 2015-11-21 / (missing location) / Michael陈; kept 20151121成绩.xls."
+      "detail": "Duplicate 2015-11-21 / (missing location) / 李桐; kept 20151121成绩.xls."
     },
     {
-      "type": "missing-location",
+      "type": "duplicate-event",
       "file": "20151121成绩.xls",
-      "detail": "No location was found in the header or filename."
-    },
-    {
-      "type": "missing-location",
-      "file": "20151219成绩.xls",
-      "detail": "No location was found in the header or filename."
-    },
-    {
-      "type": "missing-location",
-      "file": "20160326成绩.xls",
-      "detail": "No location was found in the header or filename."
-    },
-    {
-      "type": "missing-location",
-      "file": "20160415成绩.xls",
-      "detail": "No location was found in the header or filename."
+      "detail": "Duplicate 2015-11-21 / (missing location) / 林紫书; kept 20151121成绩.xls."
     },
     {
       "type": "duplicate-event",
@@ -49181,24 +49496,9 @@
       "detail": "Duplicate 2016-09-10 / 龙山湖 / 柴斌荣; kept 20160910成绩.xlsx."
     },
     {
-      "type": "missing-location",
-      "file": "20161015成绩.xlsx",
-      "detail": "No location was found in the header or filename."
-    },
-    {
-      "type": "missing-location",
-      "file": "20161105成绩.xlsx",
-      "detail": "No location was found in the header or filename."
-    },
-    {
       "type": "duplicate-event",
       "file": "201702成绩.xls",
       "detail": "Duplicate 2017-02-18 / 佘山 / 王裕民; kept 201702成绩.xls."
-    },
-    {
-      "type": "duplicate-event",
-      "file": "201702成绩.xls",
-      "detail": "Duplicate 2017-02-18 / 佘山 / 冯晓斌; kept 201702成绩.xls."
     },
     {
       "type": "duplicate-event",
@@ -49208,112 +49508,17 @@
     {
       "type": "duplicate-event",
       "file": "201702成绩.xls",
+      "detail": "Duplicate 2017-02-18 / 佘山 / 齐方; kept 201702成绩.xls."
+    },
+    {
+      "type": "duplicate-event",
+      "file": "201702成绩.xls",
       "detail": "Duplicate 2017-02-18 / 佘山 / 乔文骏; kept 201702成绩.xls."
     },
     {
       "type": "duplicate-event",
       "file": "201702成绩.xls",
-      "detail": "Duplicate 2017-02-18 / 佘山 / 齐方; kept 201702成绩.xls."
-    },
-    {
-      "type": "missing-location",
-      "file": "20180317成绩.xls",
-      "detail": "No location was found in the header or filename."
-    },
-    {
-      "type": "missing-location",
-      "file": "20180421成绩.xls",
-      "detail": "No location was found in the header or filename."
-    },
-    {
-      "type": "missing-location",
-      "file": "20180519成绩.xls",
-      "detail": "No location was found in the header or filename."
-    },
-    {
-      "type": "date-mismatch",
-      "file": "20191019成绩.xlsx",
-      "detail": "Filename date 2019-10-19 does not match worksheet date(s): 2019-11-09."
-    },
-    {
-      "type": "missing-location",
-      "file": "20191019成绩.xlsx",
-      "detail": "No location was found in the header or filename."
-    },
-    {
-      "type": "date-mismatch",
-      "file": "20200516成绩.xlsx",
-      "detail": "Filename date 2020-05-16 does not match worksheet date(s): 2019-12-13."
-    },
-    {
-      "type": "missing-location",
-      "file": "20200516成绩.xlsx",
-      "detail": "No location was found in the header or filename."
-    },
-    {
-      "type": "date-mismatch",
-      "file": "20200620成绩.xlsx",
-      "detail": "Filename date 2020-06-20 does not match worksheet date(s): 2019-12-13."
-    },
-    {
-      "type": "missing-location",
-      "file": "20200620成绩.xlsx",
-      "detail": "No location was found in the header or filename."
-    },
-    {
-      "type": "date-mismatch",
-      "file": "20200718成绩.xlsx",
-      "detail": "Filename date 2020-07-18 does not match worksheet date(s): 2019-12-13."
-    },
-    {
-      "type": "missing-location",
-      "file": "20200718成绩.xlsx",
-      "detail": "No location was found in the header or filename."
-    },
-    {
-      "type": "date-mismatch",
-      "file": "20200814成绩.xlsx",
-      "detail": "Filename date 2020-08-14 does not match worksheet date(s): 2019-12-13."
-    },
-    {
-      "type": "missing-location",
-      "file": "20200814成绩.xlsx",
-      "detail": "No location was found in the header or filename."
-    },
-    {
-      "type": "missing-location",
-      "file": "20200815成绩.xlsx",
-      "detail": "No location was found in the header or filename."
-    },
-    {
-      "type": "missing-location",
-      "file": "20200919成绩.xlsx",
-      "detail": "No location was found in the header or filename."
-    },
-    {
-      "type": "date-mismatch",
-      "file": "20201120成绩.xlsx",
-      "detail": "Filename date 2020-11-20 does not match worksheet date(s): 2019-12-13, 2020-11-21."
-    },
-    {
-      "type": "missing-location",
-      "file": "20201120成绩.xlsx",
-      "detail": "No location was found in the header or filename."
-    },
-    {
-      "type": "missing-location",
-      "file": "20201219成绩.xlsx",
-      "detail": "No location was found in the header or filename."
-    },
-    {
-      "type": "date-mismatch",
-      "file": "20210115海中海成绩.xlsx",
-      "detail": "Filename date 2021-01-15 does not match worksheet date(s): 2019-12-13, 2021-01-14."
-    },
-    {
-      "type": "missing-location",
-      "file": "20210416成绩.xlsx",
-      "detail": "No location was found in the header or filename."
+      "detail": "Duplicate 2017-02-18 / 佘山 / 冯晓斌; kept 201702成绩.xls."
     },
     {
       "type": "duplicate-event",
@@ -49366,11 +49571,6 @@
       "detail": "Duplicate 2021-04-17 / (missing location) / 朱洪文; kept 20210417成绩.xlsx."
     },
     {
-      "type": "missing-location",
-      "file": "20210417成绩.xlsx",
-      "detail": "No location was found in the header or filename."
-    },
-    {
       "type": "duplicate-event",
       "file": "20210515成绩.xlsx",
       "detail": "Duplicate 2021-05-15 / (missing location) / 朱洪文; kept 20210515成绩.xlsx."
@@ -49381,11 +49581,6 @@
       "detail": "Duplicate 2021-05-15 / (missing location) / 乔文骏; kept 20210515成绩.xlsx."
     },
     {
-      "type": "missing-location",
-      "file": "20210515成绩.xlsx",
-      "detail": "No location was found in the header or filename."
-    },
-    {
       "type": "duplicate-event",
       "file": "20210619成绩.xlsx",
       "detail": "Duplicate 2021-06-19 / (missing location) / 朱洪文; kept 20210619成绩.xlsx."
@@ -49393,72 +49588,12 @@
     {
       "type": "duplicate-event",
       "file": "20210619成绩.xlsx",
-      "detail": "Duplicate 2021-06-19 / (missing location) / 乔文骏; kept 20210619成绩.xlsx."
+      "detail": "Duplicate 2021-06-19 / (missing location) / 汤强; kept 20210619成绩.xlsx."
     },
     {
       "type": "duplicate-event",
       "file": "20210619成绩.xlsx",
-      "detail": "Duplicate 2021-06-19 / (missing location) / 汤强; kept 20210619成绩.xlsx."
-    },
-    {
-      "type": "missing-location",
-      "file": "20210619成绩.xlsx",
-      "detail": "No location was found in the header or filename."
-    },
-    {
-      "type": "missing-location",
-      "file": "20210716成绩.xlsx",
-      "detail": "No location was found in the header or filename."
-    },
-    {
-      "type": "date-mismatch",
-      "file": "20210717成绩.xlsx",
-      "detail": "Filename date 2021-07-17 does not match worksheet date(s): 2019-12-13, 2021-07-16."
-    },
-    {
-      "type": "missing-location",
-      "file": "20210717成绩.xlsx",
-      "detail": "No location was found in the header or filename."
-    },
-    {
-      "type": "missing-location",
-      "file": "20210821成绩.xlsx",
-      "detail": "No location was found in the header or filename."
-    },
-    {
-      "type": "missing-location",
-      "file": "20210918成绩.xlsx",
-      "detail": "No location was found in the header or filename."
-    },
-    {
-      "type": "missing-location",
-      "file": "20211009成绩.xlsx",
-      "detail": "No location was found in the header or filename."
-    },
-    {
-      "type": "missing-location",
-      "file": "20211120成绩.xlsx",
-      "detail": "No location was found in the header or filename."
-    },
-    {
-      "type": "missing-location",
-      "file": "20211218成绩.xlsx",
-      "detail": "No location was found in the header or filename."
-    },
-    {
-      "type": "missing-location",
-      "file": "20220218成绩.xlsx",
-      "detail": "No location was found in the header or filename."
-    },
-    {
-      "type": "missing-location",
-      "file": "20220617成绩.xlsx",
-      "detail": "No location was found in the header or filename."
-    },
-    {
-      "type": "missing-location",
-      "file": "20220716成绩.xlsx",
-      "detail": "No location was found in the header or filename."
+      "detail": "Duplicate 2021-06-19 / (missing location) / 乔文骏; kept 20210619成绩.xlsx."
     },
     {
       "type": "duplicate-event",
@@ -49589,141 +49724,6 @@
       "type": "duplicate-event",
       "file": "20230318成绩明细.xlsx",
       "detail": "Duplicate 2023-03-18 / 汤臣 / 高欣; kept 20230318成绩.xlsx."
-    },
-    {
-      "type": "missing-location",
-      "file": "20230715成绩.xlsx",
-      "detail": "No location was found in the header or filename."
-    },
-    {
-      "type": "duplicate-event",
-      "file": "20230921成绩.xlsx",
-      "detail": "Duplicate 2023-09-21 / 旗忠 / 王裕民; kept [20230921旗忠] 20230921成绩.xlsx."
-    },
-    {
-      "type": "duplicate-event",
-      "file": "20230921成绩.xlsx",
-      "detail": "Duplicate 2023-09-21 / 旗忠 / 富国平; kept [20230921旗忠] 20230921成绩.xlsx."
-    },
-    {
-      "type": "duplicate-event",
-      "file": "20230921成绩.xlsx",
-      "detail": "Duplicate 2023-09-21 / 旗忠 / 林锦煌; kept [20230921旗忠] 20230921成绩.xlsx."
-    },
-    {
-      "type": "duplicate-event",
-      "file": "20230921成绩.xlsx",
-      "detail": "Duplicate 2023-09-21 / 旗忠 / 叶兴长; kept [20230921旗忠] 20230921成绩.xlsx."
-    },
-    {
-      "type": "duplicate-event",
-      "file": "20230921成绩.xlsx",
-      "detail": "Duplicate 2023-09-21 / 旗忠 / 黄天霁; kept [20230921旗忠] 20230921成绩.xlsx."
-    },
-    {
-      "type": "duplicate-event",
-      "file": "20230921成绩.xlsx",
-      "detail": "Duplicate 2023-09-21 / 旗忠 / 王钢; kept [20230921旗忠] 20230921成绩.xlsx."
-    },
-    {
-      "type": "duplicate-event",
-      "file": "20230921成绩.xlsx",
-      "detail": "Duplicate 2023-09-21 / 旗忠 / 俞东雷; kept [20230921旗忠] 20230921成绩.xlsx."
-    },
-    {
-      "type": "duplicate-event",
-      "file": "20230921成绩.xlsx",
-      "detail": "Duplicate 2023-09-21 / 旗忠 / 凌银华; kept [20230921旗忠] 20230921成绩.xlsx."
-    },
-    {
-      "type": "duplicate-event",
-      "file": "20230921成绩.xlsx",
-      "detail": "Duplicate 2023-09-21 / 旗忠 / 田大弘; kept [20230921旗忠] 20230921成绩.xlsx."
-    },
-    {
-      "type": "duplicate-event",
-      "file": "20230921成绩.xlsx",
-      "detail": "Duplicate 2023-09-21 / 旗忠 / 钟方盛; kept [20230921旗忠] 20230921成绩.xlsx."
-    },
-    {
-      "type": "duplicate-event",
-      "file": "20230921成绩.xlsx",
-      "detail": "Duplicate 2023-09-21 / 旗忠 / 蒋宝禄; kept [20230921旗忠] 20230921成绩.xlsx."
-    },
-    {
-      "type": "duplicate-event",
-      "file": "20230921成绩.xlsx",
-      "detail": "Duplicate 2023-09-21 / 旗忠 / 李桐; kept [20230921旗忠] 20230921成绩.xlsx."
-    },
-    {
-      "type": "duplicate-event",
-      "file": "20230921成绩.xlsx",
-      "detail": "Duplicate 2023-09-21 / 旗忠 / 朱德宇; kept [20230921旗忠] 20230921成绩.xlsx."
-    },
-    {
-      "type": "duplicate-event",
-      "file": "20230921成绩.xlsx",
-      "detail": "Duplicate 2023-09-21 / 旗忠 / 齐方; kept [20230921旗忠] 20230921成绩.xlsx."
-    },
-    {
-      "type": "duplicate-event",
-      "file": "20230921成绩.xlsx",
-      "detail": "Duplicate 2023-09-21 / 旗忠 / 李嘉政; kept [20230921旗忠] 20230921成绩.xlsx."
-    },
-    {
-      "type": "duplicate-event",
-      "file": "20230921成绩.xlsx",
-      "detail": "Duplicate 2023-09-21 / 旗忠 / 郭彪; kept [20230921旗忠] 20230921成绩.xlsx."
-    },
-    {
-      "type": "duplicate-event",
-      "file": "20230921成绩.xlsx",
-      "detail": "Duplicate 2023-09-21 / 旗忠 / 冯晓斌; kept [20230921旗忠] 20230921成绩.xlsx."
-    },
-    {
-      "type": "duplicate-event",
-      "file": "20230921成绩.xlsx",
-      "detail": "Duplicate 2023-09-21 / 旗忠 / 罗仕信; kept [20230921旗忠] 20230921成绩.xlsx."
-    },
-    {
-      "type": "duplicate-event",
-      "file": "20230921成绩.xlsx",
-      "detail": "Duplicate 2023-09-21 / 旗忠 / 朱洪文; kept [20230921旗忠] 20230921成绩.xlsx."
-    },
-    {
-      "type": "duplicate-event",
-      "file": "20230921成绩.xlsx",
-      "detail": "Duplicate 2023-09-21 / 旗忠 / 余海峰; kept [20230921旗忠] 20230921成绩.xlsx."
-    },
-    {
-      "type": "duplicate-event",
-      "file": "20230921成绩.xlsx",
-      "detail": "Duplicate 2023-09-21 / 旗忠 / 沈高平; kept [20230921旗忠] 20230921成绩.xlsx."
-    },
-    {
-      "type": "duplicate-event",
-      "file": "20230921成绩.xlsx",
-      "detail": "Duplicate 2023-09-21 / 旗忠 / 汤强; kept [20230921旗忠] 20230921成绩.xlsx."
-    },
-    {
-      "type": "duplicate-event",
-      "file": "20230921成绩.xlsx",
-      "detail": "Duplicate 2023-09-21 / 旗忠 / 乔文骏; kept [20230921旗忠] 20230921成绩.xlsx."
-    },
-    {
-      "type": "missing-location",
-      "file": "20250618成绩.xlsx",
-      "detail": "No location was found in the header or filename."
-    },
-    {
-      "type": "date-mismatch",
-      "file": "20251015成绩.xlsx",
-      "detail": "Filename date 2025-10-15 does not match worksheet date(s): 2019-12-13."
-    },
-    {
-      "type": "missing-location",
-      "file": "20251015成绩.xlsx",
-      "detail": "No location was found in the header or filename."
     }
   ]
 }

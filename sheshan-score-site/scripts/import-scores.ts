@@ -21,8 +21,16 @@ function worksheetDates(rows: readonly unknown[][], expectedDate: string): strin
   const dates = new Set<string>();
 
   for (const row of rows.slice(0, headerIndex < 0 ? rows.length : headerIndex)) {
-    if (typeof row[0] !== "string") continue;
-    for (const match of row[0].matchAll(/(?:(\d{4})\s*[/-]\s*)?(\d{1,2})\s*[/-]\s*(\d{1,2})/g)) {
+    const cell = row[0];
+    if (cell instanceof Date && !Number.isNaN(cell.getTime())) {
+      const year = cell.getFullYear();
+      const month = cell.getMonth() + 1;
+      const day = cell.getDate();
+      dates.add(`${year}-${String(month).padStart(2, "0")}-${String(day).padStart(2, "0")}`);
+      continue;
+    }
+    if (typeof cell !== "string") continue;
+    for (const match of cell.matchAll(/(?:(\d{4})\s*[/-]\s*)?(\d{1,2})\s*[/-]\s*(\d{1,2})/g)) {
       const year = Number(match[1] ?? expectedYear);
       const month = Number(match[2]);
       const day = Number(match[3]);
@@ -83,6 +91,7 @@ export async function importScoreDirectory(sourceDir: string): Promise<ScoreData
     .map((entry) => entry.name)
     .sort((left, right) => left.localeCompare(right));
   const candidates = new Map<string, CandidateRecord>();
+  const recordsByKey = new Map<string, CandidateRecord[]>();
   const issues: ScoreDataset["issues"] = [];
 
   for (const filename of files) {
@@ -127,9 +136,13 @@ export async function importScoreDirectory(sourceDir: string): Promise<ScoreData
           });
         }
       }
-      parsed.records.forEach((record, sourceRow) => {
+      const publishableRecords = parsed.issues.some((issue) => issue.type === "parse-error") ? [] : parsed.records;
+      publishableRecords.forEach((record, sourceRow) => {
         const key = dedupeKey(record);
         const candidate = { record, modifiedAt: fileStat.mtimeMs, sourceRow };
+        const matchingRecords = recordsByKey.get(key) ?? [];
+        matchingRecords.push(candidate);
+        recordsByKey.set(key, matchingRecords);
         const existing = candidates.get(key);
         if (!existing) {
           candidates.set(key, candidate);
@@ -139,13 +152,7 @@ export async function importScoreDirectory(sourceDir: string): Promise<ScoreData
         const candidateIsNewer = candidate.modifiedAt > existing.modifiedAt
           || (candidate.modifiedAt === existing.modifiedAt && filename.localeCompare(existing.record.sourceFile) > 0);
         const preserved = candidateIsNewer ? candidate : existing;
-        const discarded = candidateIsNewer ? existing : candidate;
         candidates.set(key, preserved);
-        issues.push({
-          type: "duplicate-event",
-          file: discarded.record.sourceFile,
-          detail: `Duplicate ${record.date} / ${record.location ?? "(missing location)"} / ${record.person}; kept ${preserved.record.sourceFile}.`,
-        });
       });
       issues.push(...parsed.issues);
     } catch (error) {
@@ -153,6 +160,20 @@ export async function importScoreDirectory(sourceDir: string): Promise<ScoreData
         type: "parse-error",
         file: filename,
         detail: error instanceof Error ? error.message : String(error),
+      });
+    }
+  }
+
+  for (const [key, matchingRecords] of recordsByKey) {
+    if (matchingRecords.length < 2) continue;
+    const preserved = candidates.get(key);
+    if (!preserved) continue;
+    for (const candidate of matchingRecords) {
+      if (candidate === preserved) continue;
+      issues.push({
+        type: "duplicate-event",
+        file: candidate.record.sourceFile,
+        detail: `Duplicate ${preserved.record.date} / ${preserved.record.location ?? "(missing location)"} / ${preserved.record.person}; kept ${preserved.record.sourceFile}.`,
       });
     }
   }

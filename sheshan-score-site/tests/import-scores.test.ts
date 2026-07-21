@@ -6,10 +6,12 @@ import path from "node:path";
 import XLSX from "xlsx";
 import { formatImportReport, importScoreDirectory } from "../scripts/import-scores";
 
-function writeWorkbook(file: string, rows: unknown[][]): void {
+function writeWorkbook(file: string, rows: unknown[][], dateCell = false): void {
   const workbook = XLSX.utils.book_new();
-  XLSX.utils.book_append_sheet(workbook, XLSX.utils.aoa_to_sheet(rows), "Scores");
-  XLSX.writeFile(workbook, file);
+  const worksheet = XLSX.utils.aoa_to_sheet(rows, { cellDates: dateCell });
+  if (dateCell && worksheet.A1) worksheet.A1.z = "yyyy/m/d";
+  XLSX.utils.book_append_sheet(workbook, worksheet, "Scores");
+  XLSX.writeFile(workbook, file, { cellDates: dateCell });
 }
 
 test("imports xls and xlsx and keeps blank participants", async () => {
@@ -46,6 +48,56 @@ test("deduplicates an event participant in favor of the newest source file", asy
   }
 });
 
+test("names the final newest source in every issue for three duplicates", async () => {
+  const directory = await mkdtemp(path.join(os.tmpdir(), "score-import-"));
+  const rows = [
+    ["2026/6/17 东庄园景"],
+    ["序号", "姓名", "Total", "名次"],
+    [1, "张三", 91, 1],
+  ];
+  const oldest = path.join(directory, "a-oldest.xlsx");
+  const middle = path.join(directory, "b-middle.xlsx");
+  const newest = path.join(directory, "c-newest.xlsx");
+
+  try {
+    writeWorkbook(oldest, rows);
+    writeWorkbook(middle, rows);
+    writeWorkbook(newest, rows);
+    await utimes(oldest, new Date("2026-01-01"), new Date("2026-01-01"));
+    await utimes(middle, new Date("2026-02-01"), new Date("2026-02-01"));
+    await utimes(newest, new Date("2026-03-01"), new Date("2026-03-01"));
+
+    const result = await importScoreDirectory(directory);
+    const duplicateIssues = result.issues.filter((issue) => issue.type === "duplicate-event");
+
+    assert.equal(result.records[0]?.sourceFile, "c-newest.xlsx");
+    assert.equal(duplicateIssues.length, 2);
+    assert.equal(duplicateIssues.every((issue) => issue.detail.includes("kept c-newest.xlsx")), true);
+  } finally {
+    await rm(directory, { recursive: true, force: true });
+  }
+});
+
+test("reports duplicate participant rows within one source file", async () => {
+  const directory = await mkdtemp(path.join(os.tmpdir(), "score-import-"));
+
+  try {
+    writeWorkbook(path.join(directory, "duplicates.xlsx"), [
+      ["2026/6/17 东庄园景"],
+      ["序号", "姓名", "Total"],
+      [1, "张三", 91],
+      [2, "张三", 91],
+    ]);
+
+    const result = await importScoreDirectory(directory);
+
+    assert.equal(result.records.length, 1);
+    assert.equal(result.issues.filter((issue) => issue.type === "duplicate-event").length, 1);
+  } finally {
+    await rm(directory, { recursive: true, force: true });
+  }
+});
+
 test("reports when the worksheet date does not match its source filename", async () => {
   const directory = await mkdtemp(path.join(os.tmpdir(), "score-import-"));
 
@@ -59,6 +111,47 @@ test("reports when the worksheet date does not match its source filename", async
     const result = await importScoreDirectory(directory);
 
     assert.equal(result.issues.some((issue) => issue.type === "date-mismatch" && issue.file === "20260617成绩.xlsx"), true);
+  } finally {
+    await rm(directory, { recursive: true, force: true });
+  }
+});
+
+test("reports a date mismatch from a date-formatted worksheet cell", async () => {
+  const directory = await mkdtemp(path.join(os.tmpdir(), "score-import-"));
+
+  try {
+    const file = path.join(directory, "20260617成绩.xlsx");
+    writeWorkbook(file, [
+      [new Date(2026, 5, 18)],
+      ["序号", "姓名", "Total", "名次"],
+      [1, "张三", 91, 1],
+    ], true);
+    const workbook = XLSX.readFile(file, { cellDates: true, raw: true });
+    const rows = XLSX.utils.sheet_to_json<unknown[]>(workbook.Sheets[workbook.SheetNames[0]], { header: 1, raw: true });
+    assert.equal(rows[0]?.[0] instanceof Date, true);
+
+    const result = await importScoreDirectory(directory);
+
+    assert.equal(result.issues.some((issue) => issue.type === "date-mismatch" && issue.file === "20260617成绩.xlsx"), true);
+  } finally {
+    await rm(directory, { recursive: true, force: true });
+  }
+});
+
+test("does not publish records from a worksheet with no usable date", async () => {
+  const directory = await mkdtemp(path.join(os.tmpdir(), "score-import-"));
+
+  try {
+    writeWorkbook(path.join(directory, "scores.xlsx"), [
+      ["No event date"],
+      ["序号", "姓名", "Total", "名次"],
+      [1, "张三", 91, 1],
+    ]);
+
+    const result = await importScoreDirectory(directory);
+
+    assert.equal(result.issues.some((issue) => issue.type === "parse-error"), true);
+    assert.equal(result.records.length, 0);
   } finally {
     await rm(directory, { recursive: true, force: true });
   }
