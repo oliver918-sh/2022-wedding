@@ -5,6 +5,13 @@ Workbooks scanned: 189
 Records imported: 4267
 Issues found: 557
 
+## Review and publication notes
+
+- Every listed issue includes its source filename for monthly follow-up.
+- Missing locations remain unguessed and are published as null; resolve them only with source evidence.
+- Parse failures publish no records. Duplicate rows retain the newest source record and remain listed for review.
+- Date mismatches are flagged for source review; confirm the event date before correcting the source or parser.
+
 ## Missing locations
 
 Count: 84

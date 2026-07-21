@@ -170,6 +170,9 @@ test("formats totals and all four issue sections with source filenames", () => {
   }, 4);
 
   assert.match(report, /Workbooks scanned: 4/);
+  assert.match(report, /## Review and publication notes/);
+  assert.match(report, /Missing locations remain unguessed and are published as null/);
+  assert.match(report, /Every listed issue includes its source filename/);
   assert.match(report, /## Missing locations[\s\S]*missing\.xlsx/);
   assert.match(report, /## Parse failures[\s\S]*broken\.xls/);
   assert.match(report, /## Duplicate events[\s\S]*copy\.xlsx/);
