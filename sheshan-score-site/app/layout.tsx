@@ -1,7 +1,6 @@
-import type { Metadata } from "next";
 import "./globals.css";
 
-export const metadata: Metadata = {
+export const metadata = {
   title: "上海佘山周末队",
   description: "上海佘山周末队成绩记录",
   icons: {
