@@ -10,7 +10,7 @@ test("site shell uses the active team identity and local fonts", async () => {
     readFile(new URL("app/page.tsx", root), "utf8"),
   ]);
 
-  assert.match(layout, /title:\s*"上海佘山周末队"/);
+  assert.match(layout, /title:\s*"上海佘山周末队成绩档案"/);
   assert.doesNotMatch(layout, /next\/font\/google|Starter Project/);
   assert.doesNotMatch(page, /Your site is taking shape|SkeletonPreview/);
   assert.match(page, /上海佘山周末队/);
