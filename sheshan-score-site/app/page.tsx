@@ -4,10 +4,11 @@ import Image from "next/image";
 import { useMemo, useState } from "react";
 
 import scores from "@/data/scores.json";
+import { parseScoreRecords } from "@/lib/score-dataset";
 import { filterScores, getFilterOptions, getLatestEvent } from "@/lib/score-query";
 import type { ScoreRecord } from "@/lib/score-types";
 
-const records = scores.records as ScoreRecord[];
+const records = parseScoreRecords(scores);
 const options = getFilterOptions(records);
 const latestEvent = getLatestEvent(records);
 
@@ -60,13 +61,13 @@ export default function Home() {
           sizes="100vw"
         />
         <div className="hero-shade" aria-hidden="true" />
-        <nav className="nav" aria-label="网站标识">
+        <div className="nav">
           <div className="brand">
             <span className="brand-mark" aria-hidden="true">佘</span>
             <span>上海佘山周末队</span>
           </div>
           <span className="brand-en">SHESHAN WEEKEND GOLF TEAM</span>
-        </nav>
+        </div>
         <div className="hero-copy">
           <p className="eyebrow">自 2011 · 周末相聚 · 以球会友</p>
           <h1 id="page-title">

@@ -14,7 +14,7 @@ export async function generateMetadata(): Promise<Metadata> {
   const image = new URL("/og.png", origin).toString();
 
   return {
-    title: "上海佘山周末队成绩档案",
+    title,
     description,
     metadataBase: new URL(origin),
     openGraph: {
