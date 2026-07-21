@@ -125,7 +125,7 @@ export function parseWorksheet(rows: readonly unknown[][], filename: string): Pa
   const personIndex = header.findIndex((cell) => text(cell) === "姓名");
   const scoreIndex = header.findIndex((cell) => text(cell) === "Total");
   const rankIndex = header.findIndex((cell) => ["名次", "排名"].includes(text(cell)));
-  const parsedHeader = parseHeader(rows.slice(0, headerIndex).flat(), filename);
+  const parsedHeader = parseHeader(rows.slice(0, headerIndex).map((row) => row[0]), filename);
   const [year, month] = parsedHeader.date.split("-").map(Number);
   const eventId = `${parsedHeader.date}|${parsedHeader.location ?? ""}`;
   const records: ScoreRecord[] = [];

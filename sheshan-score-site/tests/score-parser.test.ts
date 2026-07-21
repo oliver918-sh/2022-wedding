@@ -70,3 +70,14 @@ test("normalizes rows below the score header", () => {
     },
   ]);
 });
+
+test("uses only the top-left pre-header cells for worksheet metadata", () => {
+  const parsed = parseWorksheet([
+    ["6/17 东庄园景", ""],
+    ["", "6/17 错误地点"],
+    ["序号", "姓名", "Total", "名次"],
+    [1, "王裕民", 94, 2],
+  ], "20260617成绩.xlsx");
+
+  assert.equal(parsed.records[0]?.location, "东庄园景");
+});
