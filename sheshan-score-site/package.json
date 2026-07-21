@@ -11,6 +11,7 @@
     "start": "node node_modules/vinext/dist/cli.js start",
     "typecheck": "node node_modules/typescript/bin/tsc --noEmit",
     "test": "node node_modules/typescript/bin/tsc --noEmit && node node_modules/tsx/dist/cli.mjs --test tests/*.test.ts && node --test tests/*.test.mjs",
+    "import:scores": "tsx scripts/import-scores.ts",
     "lint": "eslint . --ignore-pattern dist --ignore-pattern .next"
   },
   "dependencies": {

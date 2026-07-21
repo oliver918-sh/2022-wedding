@@ -1,0 +1,583 @@
+# Score import report
+
+Generated: 2026-07-21T09:40:06.040Z
+Workbooks scanned: 189
+Records imported: 4267
+Issues found: 557
+
+## Missing locations
+
+Count: 84
+
+- **[Score] 201108成绩表.xlsx**: No location was found in the header or filename.
+- **[Score] 201109成绩表.xlsx**: No location was found in the header or filename.
+- **[Score] 201110成绩表.xlsx**: No location was found in the header or filename.
+- **[Score] 201111成绩表.xlsx**: No location was found in the header or filename.
+- **[Score] 201202成绩表.xlsx**: No location was found in the header or filename.
+- **[Score] 201203成绩.xlsx**: No location was found in the header or filename.
+- **[Score] 201204成绩.xlsx**: No location was found in the header or filename.
+- **[Score] 201205成绩.xlsx**: No location was found in the header or filename.
+- **[Score] 201207成绩.xlsx**: No location was found in the header or filename.
+- **[Score] 201208成绩.xlsx**: No location was found in the header or filename.
+- **[Score] 201209成绩.xls**: No location was found in the header or filename.
+- **[Score] 201210成绩.xls**: No location was found in the header or filename.
+- **[Score] 20121201成绩.xls**: No location was found in the header or filename.
+- **201108成绩表.xlsx**: No location was found in the header or filename.
+- **201109成绩表.xlsx**: No location was found in the header or filename.
+- **201110成绩表.xlsx**: No location was found in the header or filename.
+- **201111成绩表.xlsx**: No location was found in the header or filename.
+- **201202成绩表.xlsx**: No location was found in the header or filename.
+- **201203成绩.xlsx**: No location was found in the header or filename.
+- **201204成绩.xlsx**: No location was found in the header or filename.
+- **201205成绩.xlsx**: No location was found in the header or filename.
+- **201206成绩.xlsx**: No location was found in the header or filename.
+- **201207成绩.xlsx**: No location was found in the header or filename.
+- **201208成绩.xlsx**: No location was found in the header or filename.
+- **201209成绩.xls**: No location was found in the header or filename.
+- **201210成绩.xls**: No location was found in the header or filename.
+- **20121201成绩.xls**: No location was found in the header or filename.
+- **20130323成绩.xls**: No location was found in the header or filename.
+- **20130420成绩.xlsx**: No location was found in the header or filename.
+- **20130518成绩.xlsx.xls**: No location was found in the header or filename.
+- **20130824成绩.xls**: No location was found in the header or filename.
+- **20130914成绩.xls**: No location was found in the header or filename.
+- **20131122成绩.xls**: No location was found in the header or filename.
+- **20131213成绩.xls**: No location was found in the header or filename.
+- **20140315成绩.xls**: No location was found in the header or filename.
+- **20140418成绩.xlsx**: No location was found in the header or filename.
+- **20140419成绩.xlsx**: No location was found in the header or filename.
+- **20140517成绩.xlsx**: No location was found in the header or filename.
+- **20140719成绩.xlsx**: No location was found in the header or filename.
+- **20140816成绩.xlsx**: No location was found in the header or filename.
+- **20140920成绩.xlsx**: No location was found in the header or filename.
+- **20141220成绩.xlsx**: No location was found in the header or filename.
+- **20150321成绩.xls**: No location was found in the header or filename.
+- **20150620成绩.xls**: No location was found in the header or filename.
+- **20150718成绩.xls**: No location was found in the header or filename.
+- **20150815成绩.xls**: No location was found in the header or filename.
+- **20150919成绩.xls**: No location was found in the header or filename.
+- **20151017成绩.xls**: No location was found in the header or filename.
+- **20151114成绩.xls**: No location was found in the header or filename.
+- **20151121成绩.xls**: No location was found in the header or filename.
+- **20151219成绩.xls**: No location was found in the header or filename.
+- **20160326成绩.xls**: No location was found in the header or filename.
+- **20160415成绩.xls**: No location was found in the header or filename.
+- **20161015成绩.xlsx**: No location was found in the header or filename.
+- **20161105成绩.xlsx**: No location was found in the header or filename.
+- **20180317成绩.xls**: No location was found in the header or filename.
+- **20180421成绩.xls**: No location was found in the header or filename.
+- **20180519成绩.xls**: No location was found in the header or filename.
+- **20191019成绩.xlsx**: No location was found in the header or filename.
+- **20200516成绩.xlsx**: No location was found in the header or filename.
+- **20200620成绩.xlsx**: No location was found in the header or filename.
+- **20200718成绩.xlsx**: No location was found in the header or filename.
+- **20200814成绩.xlsx**: No location was found in the header or filename.
+- **20200815成绩.xlsx**: No location was found in the header or filename.
+- **20200919成绩.xlsx**: No location was found in the header or filename.
+- **20201120成绩.xlsx**: No location was found in the header or filename.
+- **20201219成绩.xlsx**: No location was found in the header or filename.
+- **20210416成绩.xlsx**: No location was found in the header or filename.
+- **20210417成绩.xlsx**: No location was found in the header or filename.
+- **20210515成绩.xlsx**: No location was found in the header or filename.
+- **20210619成绩.xlsx**: No location was found in the header or filename.
+- **20210716成绩.xlsx**: No location was found in the header or filename.
+- **20210717成绩.xlsx**: No location was found in the header or filename.
+- **20210821成绩.xlsx**: No location was found in the header or filename.
+- **20210918成绩.xlsx**: No location was found in the header or filename.
+- **20211009成绩.xlsx**: No location was found in the header or filename.
+- **20211120成绩.xlsx**: No location was found in the header or filename.
+- **20211218成绩.xlsx**: No location was found in the header or filename.
+- **20220218成绩.xlsx**: No location was found in the header or filename.
+- **20220617成绩.xlsx**: No location was found in the header or filename.
+- **20220716成绩.xlsx**: No location was found in the header or filename.
+- **20230715成绩.xlsx**: No location was found in the header or filename.
+- **20250618成绩.xlsx**: No location was found in the header or filename.
+- **20251015成绩.xlsx**: No location was found in the header or filename.
+
+## Parse failures
+
+Count: 3
+
+- **20151017超越赛成绩.xls**: No worksheet containing the 姓名 and Total headers was found.
+- **20151114超越赛成绩.xls**: No worksheet containing the 姓名 and Total headers was found.
+- **20151121超越赛成绩.xlsx**: No worksheet containing the 姓名 and Total headers was found.
+
+## Duplicate events
+
+Count: 461
+
+- **[Score] 201108成绩表.xlsx**: Duplicate 2011-08-27 / (missing location) / 赖志培; kept 201108成绩表.xlsx.
+- **[Score] 201108成绩表.xlsx**: Duplicate 2011-08-27 / (missing location) / Michael陈; kept 201108成绩表.xlsx.
+- **[Score] 201108成绩表.xlsx**: Duplicate 2011-08-27 / (missing location) / 黄俊杰; kept 201108成绩表.xlsx.
+- **[Score] 201108成绩表.xlsx**: Duplicate 2011-08-27 / (missing location) / 王裕民; kept 201108成绩表.xlsx.
+- **[Score] 201108成绩表.xlsx**: Duplicate 2011-08-27 / (missing location) / 郑旭军; kept 201108成绩表.xlsx.
+- **[Score] 201108成绩表.xlsx**: Duplicate 2011-08-27 / (missing location) / 叶宏清; kept 201108成绩表.xlsx.
+- **[Score] 201108成绩表.xlsx**: Duplicate 2011-08-27 / (missing location) / 张保; kept 201108成绩表.xlsx.
+- **[Score] 201108成绩表.xlsx**: Duplicate 2011-08-27 / (missing location) / 张远航; kept 201108成绩表.xlsx.
+- **[Score] 201108成绩表.xlsx**: Duplicate 2011-08-27 / (missing location) / 陈保郎; kept 201108成绩表.xlsx.
+- **[Score] 201108成绩表.xlsx**: Duplicate 2011-08-27 / (missing location) / 富国平; kept 201108成绩表.xlsx.
+- **[Score] 201108成绩表.xlsx**: Duplicate 2011-08-27 / (missing location) / 林锦煌; kept 201108成绩表.xlsx.
+- **[Score] 201108成绩表.xlsx**: Duplicate 2011-08-27 / (missing location) / 潘斌; kept 201108成绩表.xlsx.
+- **[Score] 201108成绩表.xlsx**: Duplicate 2011-08-27 / (missing location) / 叶兴长; kept 201108成绩表.xlsx.
+- **[Score] 201108成绩表.xlsx**: Duplicate 2011-08-27 / (missing location) / 黄天霁; kept 201108成绩表.xlsx.
+- **[Score] 201108成绩表.xlsx**: Duplicate 2011-08-27 / (missing location) / 王钢; kept 201108成绩表.xlsx.
+- **[Score] 201108成绩表.xlsx**: Duplicate 2011-08-27 / (missing location) / 何爱勤; kept 201108成绩表.xlsx.
+- **[Score] 201108成绩表.xlsx**: Duplicate 2011-08-27 / (missing location) / 俞东雷; kept 201108成绩表.xlsx.
+- **[Score] 201108成绩表.xlsx**: Duplicate 2011-08-27 / (missing location) / 凌银华; kept 201108成绩表.xlsx.
+- **[Score] 201108成绩表.xlsx**: Duplicate 2011-08-27 / (missing location) / 田大弘; kept 201108成绩表.xlsx.
+- **[Score] 201108成绩表.xlsx**: Duplicate 2011-08-27 / (missing location) / 钟方盛; kept 201108成绩表.xlsx.
+- **[Score] 201108成绩表.xlsx**: Duplicate 2011-08-27 / (missing location) / 陈昆镇; kept 201108成绩表.xlsx.
+- **[Score] 201108成绩表.xlsx**: Duplicate 2011-08-27 / (missing location) / 莫建良; kept 201108成绩表.xlsx.
+- **[Score] 201108成绩表.xlsx**: Duplicate 2011-08-27 / (missing location) / 苏明德; kept 201108成绩表.xlsx.
+- **[Score] 201108成绩表.xlsx**: Duplicate 2011-08-27 / (missing location) / 张桂勇; kept 201108成绩表.xlsx.
+- **[Score] 201109成绩表.xlsx**: Duplicate 2011-09-17 / (missing location) / 赖志培; kept 201109成绩表.xlsx.
+- **[Score] 201109成绩表.xlsx**: Duplicate 2011-09-17 / (missing location) / Michael陈; kept 201109成绩表.xlsx.
+- **[Score] 201109成绩表.xlsx**: Duplicate 2011-09-17 / (missing location) / 黄俊杰; kept 201109成绩表.xlsx.
+- **[Score] 201109成绩表.xlsx**: Duplicate 2011-09-17 / (missing location) / 王裕民; kept 201109成绩表.xlsx.
+- **[Score] 201109成绩表.xlsx**: Duplicate 2011-09-17 / (missing location) / 郑旭军; kept 201109成绩表.xlsx.
+- **[Score] 201109成绩表.xlsx**: Duplicate 2011-09-17 / (missing location) / 叶宏清; kept 201109成绩表.xlsx.
+- **[Score] 201109成绩表.xlsx**: Duplicate 2011-09-17 / (missing location) / 张保; kept 201109成绩表.xlsx.
+- **[Score] 201109成绩表.xlsx**: Duplicate 2011-09-17 / (missing location) / 张远航; kept 201109成绩表.xlsx.
+- **[Score] 201109成绩表.xlsx**: Duplicate 2011-09-17 / (missing location) / 陈保郎; kept 201109成绩表.xlsx.
+- **[Score] 201109成绩表.xlsx**: Duplicate 2011-09-17 / (missing location) / 富国平; kept 201109成绩表.xlsx.
+- **[Score] 201109成绩表.xlsx**: Duplicate 2011-09-17 / (missing location) / 林锦煌; kept 201109成绩表.xlsx.
+- **[Score] 201109成绩表.xlsx**: Duplicate 2011-09-17 / (missing location) / 潘斌; kept 201109成绩表.xlsx.
+- **[Score] 201109成绩表.xlsx**: Duplicate 2011-09-17 / (missing location) / 叶兴长; kept 201109成绩表.xlsx.
+- **[Score] 201109成绩表.xlsx**: Duplicate 2011-09-17 / (missing location) / 黄天霁; kept 201109成绩表.xlsx.
+- **[Score] 201109成绩表.xlsx**: Duplicate 2011-09-17 / (missing location) / 王钢; kept 201109成绩表.xlsx.
+- **[Score] 201109成绩表.xlsx**: Duplicate 2011-09-17 / (missing location) / 何爱勤; kept 201109成绩表.xlsx.
+- **[Score] 201109成绩表.xlsx**: Duplicate 2011-09-17 / (missing location) / 俞东雷; kept 201109成绩表.xlsx.
+- **[Score] 201109成绩表.xlsx**: Duplicate 2011-09-17 / (missing location) / 凌银华; kept 201109成绩表.xlsx.
+- **[Score] 201109成绩表.xlsx**: Duplicate 2011-09-17 / (missing location) / 田大弘; kept 201109成绩表.xlsx.
+- **[Score] 201109成绩表.xlsx**: Duplicate 2011-09-17 / (missing location) / 钟方盛; kept 201109成绩表.xlsx.
+- **[Score] 201109成绩表.xlsx**: Duplicate 2011-09-17 / (missing location) / 陈昆镇; kept 201109成绩表.xlsx.
+- **[Score] 201109成绩表.xlsx**: Duplicate 2011-09-17 / (missing location) / 莫建良; kept 201109成绩表.xlsx.
+- **[Score] 201109成绩表.xlsx**: Duplicate 2011-09-17 / (missing location) / 苏明德; kept 201109成绩表.xlsx.
+- **[Score] 201109成绩表.xlsx**: Duplicate 2011-09-17 / (missing location) / 张桂勇; kept 201109成绩表.xlsx.
+- **[Score] 201110成绩表.xlsx**: Duplicate 2011-10-15 / (missing location) / 赖志培; kept 201110成绩表.xlsx.
+- **[Score] 201110成绩表.xlsx**: Duplicate 2011-10-15 / (missing location) / Michael陈; kept 201110成绩表.xlsx.
+- **[Score] 201110成绩表.xlsx**: Duplicate 2011-10-15 / (missing location) / 黄俊杰; kept 201110成绩表.xlsx.
+- **[Score] 201110成绩表.xlsx**: Duplicate 2011-10-15 / (missing location) / 王裕民; kept 201110成绩表.xlsx.
+- **[Score] 201110成绩表.xlsx**: Duplicate 2011-10-15 / (missing location) / 郑旭军; kept 201110成绩表.xlsx.
+- **[Score] 201110成绩表.xlsx**: Duplicate 2011-10-15 / (missing location) / 叶宏清; kept 201110成绩表.xlsx.
+- **[Score] 201110成绩表.xlsx**: Duplicate 2011-10-15 / (missing location) / 张保; kept 201110成绩表.xlsx.
+- **[Score] 201110成绩表.xlsx**: Duplicate 2011-10-15 / (missing location) / 张远航; kept 201110成绩表.xlsx.
+- **[Score] 201110成绩表.xlsx**: Duplicate 2011-10-15 / (missing location) / 陈保郎; kept 201110成绩表.xlsx.
+- **[Score] 201110成绩表.xlsx**: Duplicate 2011-10-15 / (missing location) / 富国平; kept 201110成绩表.xlsx.
+- **[Score] 201110成绩表.xlsx**: Duplicate 2011-10-15 / (missing location) / 林锦煌; kept 201110成绩表.xlsx.
+- **[Score] 201110成绩表.xlsx**: Duplicate 2011-10-15 / (missing location) / 潘斌; kept 201110成绩表.xlsx.
+- **[Score] 201110成绩表.xlsx**: Duplicate 2011-10-15 / (missing location) / 叶兴长; kept 201110成绩表.xlsx.
+- **[Score] 201110成绩表.xlsx**: Duplicate 2011-10-15 / (missing location) / 黄天霁; kept 201110成绩表.xlsx.
+- **[Score] 201110成绩表.xlsx**: Duplicate 2011-10-15 / (missing location) / 王钢; kept 201110成绩表.xlsx.
+- **[Score] 201110成绩表.xlsx**: Duplicate 2011-10-15 / (missing location) / 何爱勤; kept 201110成绩表.xlsx.
+- **[Score] 201110成绩表.xlsx**: Duplicate 2011-10-15 / (missing location) / 俞东雷; kept 201110成绩表.xlsx.
+- **[Score] 201110成绩表.xlsx**: Duplicate 2011-10-15 / (missing location) / 凌银华; kept 201110成绩表.xlsx.
+- **[Score] 201110成绩表.xlsx**: Duplicate 2011-10-15 / (missing location) / 田大弘; kept 201110成绩表.xlsx.
+- **[Score] 201110成绩表.xlsx**: Duplicate 2011-10-15 / (missing location) / 钟方盛; kept 201110成绩表.xlsx.
+- **[Score] 201110成绩表.xlsx**: Duplicate 2011-10-15 / (missing location) / 陈昆镇; kept 201110成绩表.xlsx.
+- **[Score] 201110成绩表.xlsx**: Duplicate 2011-10-15 / (missing location) / 莫建良; kept 201110成绩表.xlsx.
+- **[Score] 201110成绩表.xlsx**: Duplicate 2011-10-15 / (missing location) / 苏明德; kept 201110成绩表.xlsx.
+- **[Score] 201110成绩表.xlsx**: Duplicate 2011-10-15 / (missing location) / 张桂勇; kept 201110成绩表.xlsx.
+- **[Score] 201111成绩表.xlsx**: Duplicate 2011-11-15 / (missing location) / 赖志培; kept 201111成绩表.xlsx.
+- **[Score] 201111成绩表.xlsx**: Duplicate 2011-11-15 / (missing location) / Michael陈; kept 201111成绩表.xlsx.
+- **[Score] 201111成绩表.xlsx**: Duplicate 2011-11-15 / (missing location) / 黄俊杰; kept 201111成绩表.xlsx.
+- **[Score] 201111成绩表.xlsx**: Duplicate 2011-11-15 / (missing location) / 王裕民; kept 201111成绩表.xlsx.
+- **[Score] 201111成绩表.xlsx**: Duplicate 2011-11-15 / (missing location) / 郑旭军; kept 201111成绩表.xlsx.
+- **[Score] 201111成绩表.xlsx**: Duplicate 2011-11-15 / (missing location) / 叶宏清; kept 201111成绩表.xlsx.
+- **[Score] 201111成绩表.xlsx**: Duplicate 2011-11-15 / (missing location) / 张保; kept 201111成绩表.xlsx.
+- **[Score] 201111成绩表.xlsx**: Duplicate 2011-11-15 / (missing location) / 张远航; kept 201111成绩表.xlsx.
+- **[Score] 201111成绩表.xlsx**: Duplicate 2011-11-15 / (missing location) / 陈保郎; kept 201111成绩表.xlsx.
+- **[Score] 201111成绩表.xlsx**: Duplicate 2011-11-15 / (missing location) / 富国平; kept 201111成绩表.xlsx.
+- **[Score] 201111成绩表.xlsx**: Duplicate 2011-11-15 / (missing location) / 林锦煌; kept 201111成绩表.xlsx.
+- **[Score] 201111成绩表.xlsx**: Duplicate 2011-11-15 / (missing location) / 潘斌; kept 201111成绩表.xlsx.
+- **[Score] 201111成绩表.xlsx**: Duplicate 2011-11-15 / (missing location) / 叶兴长; kept 201111成绩表.xlsx.
+- **[Score] 201111成绩表.xlsx**: Duplicate 2011-11-15 / (missing location) / 黄天霁; kept 201111成绩表.xlsx.
+- **[Score] 201111成绩表.xlsx**: Duplicate 2011-11-15 / (missing location) / 王钢; kept 201111成绩表.xlsx.
+- **[Score] 201111成绩表.xlsx**: Duplicate 2011-11-15 / (missing location) / 何爱勤; kept 201111成绩表.xlsx.
+- **[Score] 201111成绩表.xlsx**: Duplicate 2011-11-15 / (missing location) / 俞东雷; kept 201111成绩表.xlsx.
+- **[Score] 201111成绩表.xlsx**: Duplicate 2011-11-15 / (missing location) / 凌银华; kept 201111成绩表.xlsx.
+- **[Score] 201111成绩表.xlsx**: Duplicate 2011-11-15 / (missing location) / 田大弘; kept 201111成绩表.xlsx.
+- **[Score] 201111成绩表.xlsx**: Duplicate 2011-11-15 / (missing location) / 钟方盛; kept 201111成绩表.xlsx.
+- **[Score] 201111成绩表.xlsx**: Duplicate 2011-11-15 / (missing location) / 陈昆镇; kept 201111成绩表.xlsx.
+- **[Score] 201111成绩表.xlsx**: Duplicate 2011-11-15 / (missing location) / 莫建良; kept 201111成绩表.xlsx.
+- **[Score] 201111成绩表.xlsx**: Duplicate 2011-11-15 / (missing location) / 苏明德; kept 201111成绩表.xlsx.
+- **[Score] 201111成绩表.xlsx**: Duplicate 2011-11-15 / (missing location) / 张桂勇; kept 201111成绩表.xlsx.
+- **[Score] 201202成绩表.xlsx**: Duplicate 2012-02-18 / (missing location) / 赖志培; kept 201202成绩表.xlsx.
+- **[Score] 201202成绩表.xlsx**: Duplicate 2012-02-18 / (missing location) / Michael陈; kept 201202成绩表.xlsx.
+- **[Score] 201202成绩表.xlsx**: Duplicate 2012-02-18 / (missing location) / 黄俊杰; kept 201202成绩表.xlsx.
+- **[Score] 201202成绩表.xlsx**: Duplicate 2012-02-18 / (missing location) / 王裕民; kept 201202成绩表.xlsx.
+- **[Score] 201202成绩表.xlsx**: Duplicate 2012-02-18 / (missing location) / 郑旭军; kept 201202成绩表.xlsx.
+- **[Score] 201202成绩表.xlsx**: Duplicate 2012-02-18 / (missing location) / 叶宏清; kept 201202成绩表.xlsx.
+- **[Score] 201202成绩表.xlsx**: Duplicate 2012-02-18 / (missing location) / 张保; kept 201202成绩表.xlsx.
+- **[Score] 201202成绩表.xlsx**: Duplicate 2012-02-18 / (missing location) / 张远航; kept 201202成绩表.xlsx.
+- **[Score] 201202成绩表.xlsx**: Duplicate 2012-02-18 / (missing location) / 陈保郎; kept 201202成绩表.xlsx.
+- **[Score] 201202成绩表.xlsx**: Duplicate 2012-02-18 / (missing location) / 富国平; kept 201202成绩表.xlsx.
+- **[Score] 201202成绩表.xlsx**: Duplicate 2012-02-18 / (missing location) / 林锦煌; kept 201202成绩表.xlsx.
+- **[Score] 201202成绩表.xlsx**: Duplicate 2012-02-18 / (missing location) / 潘斌; kept 201202成绩表.xlsx.
+- **[Score] 201202成绩表.xlsx**: Duplicate 2012-02-18 / (missing location) / 叶兴长; kept 201202成绩表.xlsx.
+- **[Score] 201202成绩表.xlsx**: Duplicate 2012-02-18 / (missing location) / 黄天霁; kept 201202成绩表.xlsx.
+- **[Score] 201202成绩表.xlsx**: Duplicate 2012-02-18 / (missing location) / 王钢; kept 201202成绩表.xlsx.
+- **[Score] 201202成绩表.xlsx**: Duplicate 2012-02-18 / (missing location) / 何爱勤; kept 201202成绩表.xlsx.
+- **[Score] 201202成绩表.xlsx**: Duplicate 2012-02-18 / (missing location) / 俞东雷; kept 201202成绩表.xlsx.
+- **[Score] 201202成绩表.xlsx**: Duplicate 2012-02-18 / (missing location) / 凌银华; kept 201202成绩表.xlsx.
+- **[Score] 201202成绩表.xlsx**: Duplicate 2012-02-18 / (missing location) / 田大弘; kept 201202成绩表.xlsx.
+- **[Score] 201202成绩表.xlsx**: Duplicate 2012-02-18 / (missing location) / 钟方盛; kept 201202成绩表.xlsx.
+- **[Score] 201202成绩表.xlsx**: Duplicate 2012-02-18 / (missing location) / 陈昆镇; kept 201202成绩表.xlsx.
+- **[Score] 201202成绩表.xlsx**: Duplicate 2012-02-18 / (missing location) / 莫建良; kept 201202成绩表.xlsx.
+- **[Score] 201202成绩表.xlsx**: Duplicate 2012-02-18 / (missing location) / 苏明德; kept 201202成绩表.xlsx.
+- **[Score] 201202成绩表.xlsx**: Duplicate 2012-02-18 / (missing location) / 张桂勇; kept 201202成绩表.xlsx.
+- **[Score] 201203成绩.xlsx**: Duplicate 2012-03-17 / (missing location) / 赖志培; kept 201203成绩.xlsx.
+- **[Score] 201203成绩.xlsx**: Duplicate 2012-03-17 / (missing location) / Michael陈; kept 201203成绩.xlsx.
+- **[Score] 201203成绩.xlsx**: Duplicate 2012-03-17 / (missing location) / 黄俊杰; kept 201203成绩.xlsx.
+- **[Score] 201203成绩.xlsx**: Duplicate 2012-03-17 / (missing location) / 王裕民; kept 201203成绩.xlsx.
+- **[Score] 201203成绩.xlsx**: Duplicate 2012-03-17 / (missing location) / 郑旭军; kept 201203成绩.xlsx.
+- **[Score] 201203成绩.xlsx**: Duplicate 2012-03-17 / (missing location) / 叶宏清; kept 201203成绩.xlsx.
+- **[Score] 201203成绩.xlsx**: Duplicate 2012-03-17 / (missing location) / 张保; kept 201203成绩.xlsx.
+- **[Score] 201203成绩.xlsx**: Duplicate 2012-03-17 / (missing location) / 张远航; kept 201203成绩.xlsx.
+- **[Score] 201203成绩.xlsx**: Duplicate 2012-03-17 / (missing location) / 陈保郎; kept 201203成绩.xlsx.
+- **[Score] 201203成绩.xlsx**: Duplicate 2012-03-17 / (missing location) / 富国平; kept 201203成绩.xlsx.
+- **[Score] 201203成绩.xlsx**: Duplicate 2012-03-17 / (missing location) / 林锦煌; kept 201203成绩.xlsx.
+- **[Score] 201203成绩.xlsx**: Duplicate 2012-03-17 / (missing location) / 潘斌; kept 201203成绩.xlsx.
+- **[Score] 201203成绩.xlsx**: Duplicate 2012-03-17 / (missing location) / 叶兴长; kept 201203成绩.xlsx.
+- **[Score] 201203成绩.xlsx**: Duplicate 2012-03-17 / (missing location) / 黄天霁; kept 201203成绩.xlsx.
+- **[Score] 201203成绩.xlsx**: Duplicate 2012-03-17 / (missing location) / 王钢; kept 201203成绩.xlsx.
+- **[Score] 201203成绩.xlsx**: Duplicate 2012-03-17 / (missing location) / 何爱勤; kept 201203成绩.xlsx.
+- **[Score] 201203成绩.xlsx**: Duplicate 2012-03-17 / (missing location) / 俞东雷; kept 201203成绩.xlsx.
+- **[Score] 201203成绩.xlsx**: Duplicate 2012-03-17 / (missing location) / 凌银华; kept 201203成绩.xlsx.
+- **[Score] 201203成绩.xlsx**: Duplicate 2012-03-17 / (missing location) / 田大弘; kept 201203成绩.xlsx.
+- **[Score] 201203成绩.xlsx**: Duplicate 2012-03-17 / (missing location) / 钟方盛; kept 201203成绩.xlsx.
+- **[Score] 201203成绩.xlsx**: Duplicate 2012-03-17 / (missing location) / 陈昆镇; kept 201203成绩.xlsx.
+- **[Score] 201203成绩.xlsx**: Duplicate 2012-03-17 / (missing location) / 莫建良; kept 201203成绩.xlsx.
+- **[Score] 201203成绩.xlsx**: Duplicate 2012-03-17 / (missing location) / 苏明德; kept 201203成绩.xlsx.
+- **[Score] 201203成绩.xlsx**: Duplicate 2012-03-17 / (missing location) / 张桂勇; kept 201203成绩.xlsx.
+- **[Score] 201204成绩.xlsx**: Duplicate 2012-04-21 / (missing location) / 赖志培; kept 201204成绩.xlsx.
+- **[Score] 201204成绩.xlsx**: Duplicate 2012-04-21 / (missing location) / Michael陈; kept 201204成绩.xlsx.
+- **[Score] 201204成绩.xlsx**: Duplicate 2012-04-21 / (missing location) / 黄俊杰; kept 201204成绩.xlsx.
+- **[Score] 201204成绩.xlsx**: Duplicate 2012-04-21 / (missing location) / 王裕民; kept 201204成绩.xlsx.
+- **[Score] 201204成绩.xlsx**: Duplicate 2012-04-21 / (missing location) / 郑旭军; kept 201204成绩.xlsx.
+- **[Score] 201204成绩.xlsx**: Duplicate 2012-04-21 / (missing location) / 叶宏清; kept 201204成绩.xlsx.
+- **[Score] 201204成绩.xlsx**: Duplicate 2012-04-21 / (missing location) / 张保; kept 201204成绩.xlsx.
+- **[Score] 201204成绩.xlsx**: Duplicate 2012-04-21 / (missing location) / 张远航; kept 201204成绩.xlsx.
+- **[Score] 201204成绩.xlsx**: Duplicate 2012-04-21 / (missing location) / 陈保郎; kept 201204成绩.xlsx.
+- **[Score] 201204成绩.xlsx**: Duplicate 2012-04-21 / (missing location) / 富国平; kept 201204成绩.xlsx.
+- **[Score] 201204成绩.xlsx**: Duplicate 2012-04-21 / (missing location) / 林锦煌; kept 201204成绩.xlsx.
+- **[Score] 201204成绩.xlsx**: Duplicate 2012-04-21 / (missing location) / 潘斌; kept 201204成绩.xlsx.
+- **[Score] 201204成绩.xlsx**: Duplicate 2012-04-21 / (missing location) / 叶兴长; kept 201204成绩.xlsx.
+- **[Score] 201204成绩.xlsx**: Duplicate 2012-04-21 / (missing location) / 黄天霁; kept 201204成绩.xlsx.
+- **[Score] 201204成绩.xlsx**: Duplicate 2012-04-21 / (missing location) / 王钢; kept 201204成绩.xlsx.
+- **[Score] 201204成绩.xlsx**: Duplicate 2012-04-21 / (missing location) / 何爱勤; kept 201204成绩.xlsx.
+- **[Score] 201204成绩.xlsx**: Duplicate 2012-04-21 / (missing location) / 俞东雷; kept 201204成绩.xlsx.
+- **[Score] 201204成绩.xlsx**: Duplicate 2012-04-21 / (missing location) / 凌银华; kept 201204成绩.xlsx.
+- **[Score] 201204成绩.xlsx**: Duplicate 2012-04-21 / (missing location) / 田大弘; kept 201204成绩.xlsx.
+- **[Score] 201204成绩.xlsx**: Duplicate 2012-04-21 / (missing location) / 钟方盛; kept 201204成绩.xlsx.
+- **[Score] 201204成绩.xlsx**: Duplicate 2012-04-21 / (missing location) / 陈昆镇; kept 201204成绩.xlsx.
+- **[Score] 201204成绩.xlsx**: Duplicate 2012-04-21 / (missing location) / 莫建良; kept 201204成绩.xlsx.
+- **[Score] 201204成绩.xlsx**: Duplicate 2012-04-21 / (missing location) / 苏明德; kept 201204成绩.xlsx.
+- **[Score] 201204成绩.xlsx**: Duplicate 2012-04-21 / (missing location) / 张桂勇; kept 201204成绩.xlsx.
+- **[Score] 201205成绩.xlsx**: Duplicate 2012-05-19 / (missing location) / 赖志培; kept 201205成绩.xlsx.
+- **[Score] 201205成绩.xlsx**: Duplicate 2012-05-19 / (missing location) / Michael陈; kept 201205成绩.xlsx.
+- **[Score] 201205成绩.xlsx**: Duplicate 2012-05-19 / (missing location) / 黄俊杰; kept 201205成绩.xlsx.
+- **[Score] 201205成绩.xlsx**: Duplicate 2012-05-19 / (missing location) / 王裕民; kept 201205成绩.xlsx.
+- **[Score] 201205成绩.xlsx**: Duplicate 2012-05-19 / (missing location) / 郑旭军; kept 201205成绩.xlsx.
+- **[Score] 201205成绩.xlsx**: Duplicate 2012-05-19 / (missing location) / 叶宏清; kept 201205成绩.xlsx.
+- **[Score] 201205成绩.xlsx**: Duplicate 2012-05-19 / (missing location) / 张保; kept 201205成绩.xlsx.
+- **[Score] 201205成绩.xlsx**: Duplicate 2012-05-19 / (missing location) / 张远航; kept 201205成绩.xlsx.
+- **[Score] 201205成绩.xlsx**: Duplicate 2012-05-19 / (missing location) / 陈保郎; kept 201205成绩.xlsx.
+- **[Score] 201205成绩.xlsx**: Duplicate 2012-05-19 / (missing location) / 富国平; kept 201205成绩.xlsx.
+- **[Score] 201205成绩.xlsx**: Duplicate 2012-05-19 / (missing location) / 林锦煌; kept 201205成绩.xlsx.
+- **[Score] 201205成绩.xlsx**: Duplicate 2012-05-19 / (missing location) / 潘斌; kept 201205成绩.xlsx.
+- **[Score] 201205成绩.xlsx**: Duplicate 2012-05-19 / (missing location) / 叶兴长; kept 201205成绩.xlsx.
+- **[Score] 201205成绩.xlsx**: Duplicate 2012-05-19 / (missing location) / 黄天霁; kept 201205成绩.xlsx.
+- **[Score] 201205成绩.xlsx**: Duplicate 2012-05-19 / (missing location) / 王钢; kept 201205成绩.xlsx.
+- **[Score] 201205成绩.xlsx**: Duplicate 2012-05-19 / (missing location) / 何爱勤; kept 201205成绩.xlsx.
+- **[Score] 201205成绩.xlsx**: Duplicate 2012-05-19 / (missing location) / 俞东雷; kept 201205成绩.xlsx.
+- **[Score] 201205成绩.xlsx**: Duplicate 2012-05-19 / (missing location) / 凌银华; kept 201205成绩.xlsx.
+- **[Score] 201205成绩.xlsx**: Duplicate 2012-05-19 / (missing location) / 田大弘; kept 201205成绩.xlsx.
+- **[Score] 201205成绩.xlsx**: Duplicate 2012-05-19 / (missing location) / 钟方盛; kept 201205成绩.xlsx.
+- **[Score] 201205成绩.xlsx**: Duplicate 2012-05-19 / (missing location) / 陈昆镇; kept 201205成绩.xlsx.
+- **[Score] 201205成绩.xlsx**: Duplicate 2012-05-19 / (missing location) / 莫建良; kept 201205成绩.xlsx.
+- **[Score] 201205成绩.xlsx**: Duplicate 2012-05-19 / (missing location) / 苏明德; kept 201205成绩.xlsx.
+- **[Score] 201205成绩.xlsx**: Duplicate 2012-05-19 / (missing location) / 张桂勇; kept 201205成绩.xlsx.
+- **[Score] 201205成绩.xlsx**: Duplicate 2012-05-19 / (missing location) / 蒋宝禄; kept 201205成绩.xlsx.
+- **[Score] 201205成绩.xlsx**: Duplicate 2012-05-19 / (missing location) / 李桐; kept 201205成绩.xlsx.
+- **[Score] 201207成绩.xlsx**: Duplicate 2012-07-21 / (missing location) / 赖志培; kept 201207成绩.xlsx.
+- **[Score] 201207成绩.xlsx**: Duplicate 2012-07-21 / (missing location) / Michael陈; kept 201207成绩.xlsx.
+- **[Score] 201207成绩.xlsx**: Duplicate 2012-07-21 / (missing location) / 黄俊杰; kept 201207成绩.xlsx.
+- **[Score] 201207成绩.xlsx**: Duplicate 2012-07-21 / (missing location) / 王裕民; kept 201207成绩.xlsx.
+- **[Score] 201207成绩.xlsx**: Duplicate 2012-07-21 / (missing location) / 郑旭军; kept 201207成绩.xlsx.
+- **[Score] 201207成绩.xlsx**: Duplicate 2012-07-21 / (missing location) / 叶宏清; kept 201207成绩.xlsx.
+- **[Score] 201207成绩.xlsx**: Duplicate 2012-07-21 / (missing location) / 张保; kept 201207成绩.xlsx.
+- **[Score] 201207成绩.xlsx**: Duplicate 2012-07-21 / (missing location) / 张远航; kept 201207成绩.xlsx.
+- **[Score] 201207成绩.xlsx**: Duplicate 2012-07-21 / (missing location) / 陈保郎; kept 201207成绩.xlsx.
+- **[Score] 201207成绩.xlsx**: Duplicate 2012-07-21 / (missing location) / 富国平; kept 201207成绩.xlsx.
+- **[Score] 201207成绩.xlsx**: Duplicate 2012-07-21 / (missing location) / 林锦煌; kept 201207成绩.xlsx.
+- **[Score] 201207成绩.xlsx**: Duplicate 2012-07-21 / (missing location) / 潘斌; kept 201207成绩.xlsx.
+- **[Score] 201207成绩.xlsx**: Duplicate 2012-07-21 / (missing location) / 叶兴长; kept 201207成绩.xlsx.
+- **[Score] 201207成绩.xlsx**: Duplicate 2012-07-21 / (missing location) / 黄天霁; kept 201207成绩.xlsx.
+- **[Score] 201207成绩.xlsx**: Duplicate 2012-07-21 / (missing location) / 王钢; kept 201207成绩.xlsx.
+- **[Score] 201207成绩.xlsx**: Duplicate 2012-07-21 / (missing location) / 何爱勤; kept 201207成绩.xlsx.
+- **[Score] 201207成绩.xlsx**: Duplicate 2012-07-21 / (missing location) / 俞东雷; kept 201207成绩.xlsx.
+- **[Score] 201207成绩.xlsx**: Duplicate 2012-07-21 / (missing location) / 凌银华; kept 201207成绩.xlsx.
+- **[Score] 201207成绩.xlsx**: Duplicate 2012-07-21 / (missing location) / 田大弘; kept 201207成绩.xlsx.
+- **[Score] 201207成绩.xlsx**: Duplicate 2012-07-21 / (missing location) / 钟方盛; kept 201207成绩.xlsx.
+- **[Score] 201207成绩.xlsx**: Duplicate 2012-07-21 / (missing location) / 陈昆镇; kept 201207成绩.xlsx.
+- **[Score] 201207成绩.xlsx**: Duplicate 2012-07-21 / (missing location) / 莫建良; kept 201207成绩.xlsx.
+- **[Score] 201207成绩.xlsx**: Duplicate 2012-07-21 / (missing location) / 苏明德; kept 201207成绩.xlsx.
+- **[Score] 201207成绩.xlsx**: Duplicate 2012-07-21 / (missing location) / 张桂勇; kept 201207成绩.xlsx.
+- **[Score] 201207成绩.xlsx**: Duplicate 2012-07-21 / (missing location) / 蒋宝禄; kept 201207成绩.xlsx.
+- **[Score] 201207成绩.xlsx**: Duplicate 2012-07-21 / (missing location) / 李桐; kept 201207成绩.xlsx.
+- **[Score] 201207成绩.xlsx**: Duplicate 2012-07-21 / (missing location) / 薛立功; kept 201207成绩.xlsx.
+- **[Score] 201208成绩.xlsx**: Duplicate 2012-08-04 / (missing location) / 赖志培; kept 201208成绩.xlsx.
+- **[Score] 201208成绩.xlsx**: Duplicate 2012-08-04 / (missing location) / Michael陈; kept 201208成绩.xlsx.
+- **[Score] 201208成绩.xlsx**: Duplicate 2012-08-04 / (missing location) / 黄俊杰; kept 201208成绩.xlsx.
+- **[Score] 201208成绩.xlsx**: Duplicate 2012-08-04 / (missing location) / 王裕民; kept 201208成绩.xlsx.
+- **[Score] 201208成绩.xlsx**: Duplicate 2012-08-04 / (missing location) / 郑旭军; kept 201208成绩.xlsx.
+- **[Score] 201208成绩.xlsx**: Duplicate 2012-08-04 / (missing location) / 叶宏清; kept 201208成绩.xlsx.
+- **[Score] 201208成绩.xlsx**: Duplicate 2012-08-04 / (missing location) / 张保; kept 201208成绩.xlsx.
+- **[Score] 201208成绩.xlsx**: Duplicate 2012-08-04 / (missing location) / 张远航; kept 201208成绩.xlsx.
+- **[Score] 201208成绩.xlsx**: Duplicate 2012-08-04 / (missing location) / 陈保郎; kept 201208成绩.xlsx.
+- **[Score] 201208成绩.xlsx**: Duplicate 2012-08-04 / (missing location) / 富国平; kept 201208成绩.xlsx.
+- **[Score] 201208成绩.xlsx**: Duplicate 2012-08-04 / (missing location) / 林锦煌; kept 201208成绩.xlsx.
+- **[Score] 201208成绩.xlsx**: Duplicate 2012-08-04 / (missing location) / 潘斌; kept 201208成绩.xlsx.
+- **[Score] 201208成绩.xlsx**: Duplicate 2012-08-04 / (missing location) / 叶兴长; kept 201208成绩.xlsx.
+- **[Score] 201208成绩.xlsx**: Duplicate 2012-08-04 / (missing location) / 黄天霁; kept 201208成绩.xlsx.
+- **[Score] 201208成绩.xlsx**: Duplicate 2012-08-04 / (missing location) / 王钢; kept 201208成绩.xlsx.
+- **[Score] 201208成绩.xlsx**: Duplicate 2012-08-04 / (missing location) / 何爱勤; kept 201208成绩.xlsx.
+- **[Score] 201208成绩.xlsx**: Duplicate 2012-08-04 / (missing location) / 俞东雷; kept 201208成绩.xlsx.
+- **[Score] 201208成绩.xlsx**: Duplicate 2012-08-04 / (missing location) / 凌银华; kept 201208成绩.xlsx.
+- **[Score] 201208成绩.xlsx**: Duplicate 2012-08-04 / (missing location) / 田大弘; kept 201208成绩.xlsx.
+- **[Score] 201208成绩.xlsx**: Duplicate 2012-08-04 / (missing location) / 钟方盛; kept 201208成绩.xlsx.
+- **[Score] 201208成绩.xlsx**: Duplicate 2012-08-04 / (missing location) / 陈昆镇; kept 201208成绩.xlsx.
+- **[Score] 201208成绩.xlsx**: Duplicate 2012-08-04 / (missing location) / 莫建良; kept 201208成绩.xlsx.
+- **[Score] 201208成绩.xlsx**: Duplicate 2012-08-04 / (missing location) / 苏明德; kept 201208成绩.xlsx.
+- **[Score] 201208成绩.xlsx**: Duplicate 2012-08-04 / (missing location) / 张桂勇; kept 201208成绩.xlsx.
+- **[Score] 201208成绩.xlsx**: Duplicate 2012-08-04 / (missing location) / 蒋宝禄; kept 201208成绩.xlsx.
+- **[Score] 201208成绩.xlsx**: Duplicate 2012-08-04 / (missing location) / 李桐; kept 201208成绩.xlsx.
+- **[Score] 201208成绩.xlsx**: Duplicate 2012-08-04 / (missing location) / 薛立功; kept 201208成绩.xlsx.
+- **[Score] 201209成绩.xls**: Duplicate 2012-09-14 / (missing location) / 赖志培; kept 201209成绩.xls.
+- **[Score] 201209成绩.xls**: Duplicate 2012-09-14 / (missing location) / Michael陈; kept 201209成绩.xls.
+- **[Score] 201209成绩.xls**: Duplicate 2012-09-14 / (missing location) / 王裕民; kept 201209成绩.xls.
+- **[Score] 201209成绩.xls**: Duplicate 2012-09-14 / (missing location) / 张远航; kept 201209成绩.xls.
+- **[Score] 201209成绩.xls**: Duplicate 2012-09-14 / (missing location) / 陈保郎; kept 201209成绩.xls.
+- **[Score] 201209成绩.xls**: Duplicate 2012-09-14 / (missing location) / 富国平; kept 201209成绩.xls.
+- **[Score] 201209成绩.xls**: Duplicate 2012-09-14 / (missing location) / 林锦煌; kept 201209成绩.xls.
+- **[Score] 201209成绩.xls**: Duplicate 2012-09-14 / (missing location) / 潘斌; kept 201209成绩.xls.
+- **[Score] 201209成绩.xls**: Duplicate 2012-09-14 / (missing location) / 叶兴长; kept 201209成绩.xls.
+- **[Score] 201209成绩.xls**: Duplicate 2012-09-14 / (missing location) / 黄天霁; kept 201209成绩.xls.
+- **[Score] 201209成绩.xls**: Duplicate 2012-09-14 / (missing location) / 王钢; kept 201209成绩.xls.
+- **[Score] 201209成绩.xls**: Duplicate 2012-09-14 / (missing location) / 俞东雷; kept 201209成绩.xls.
+- **[Score] 201209成绩.xls**: Duplicate 2012-09-14 / (missing location) / 凌银华; kept 201209成绩.xls.
+- **[Score] 201209成绩.xls**: Duplicate 2012-09-14 / (missing location) / 田大弘; kept 201209成绩.xls.
+- **[Score] 201209成绩.xls**: Duplicate 2012-09-14 / (missing location) / 钟方盛; kept 201209成绩.xls.
+- **[Score] 201209成绩.xls**: Duplicate 2012-09-14 / (missing location) / 陈昆镇; kept 201209成绩.xls.
+- **[Score] 201209成绩.xls**: Duplicate 2012-09-14 / (missing location) / 苏明德; kept 201209成绩.xls.
+- **[Score] 201209成绩.xls**: Duplicate 2012-09-14 / (missing location) / 张桂勇; kept 201209成绩.xls.
+- **[Score] 201209成绩.xls**: Duplicate 2012-09-14 / (missing location) / 蒋宝禄; kept 201209成绩.xls.
+- **[Score] 201209成绩.xls**: Duplicate 2012-09-14 / (missing location) / 李桐; kept 201209成绩.xls.
+- **[Score] 201209成绩.xls**: Duplicate 2012-09-14 / (missing location) / 薛立功; kept 201209成绩.xls.
+- **[Score] 201209成绩.xls**: Duplicate 2012-09-14 / (missing location) / 周世淙; kept 201209成绩.xls.
+- **[Score] 201209成绩.xls**: Duplicate 2012-09-14 / (missing location) / 朱德宇; kept 201209成绩.xls.
+- **[Score] 201209成绩.xls**: Duplicate 2012-09-14 / (missing location) / 齐方; kept 201209成绩.xls.
+- **[Score] 201210成绩.xls**: Duplicate 2012-10-20 / (missing location) / 赖志培; kept 201210成绩.xls.
+- **[Score] 201210成绩.xls**: Duplicate 2012-10-20 / (missing location) / Michael陈; kept 201210成绩.xls.
+- **[Score] 201210成绩.xls**: Duplicate 2012-10-20 / (missing location) / 王裕民; kept 201210成绩.xls.
+- **[Score] 201210成绩.xls**: Duplicate 2012-10-20 / (missing location) / 张远航; kept 201210成绩.xls.
+- **[Score] 201210成绩.xls**: Duplicate 2012-10-20 / (missing location) / 陈保郎; kept 201210成绩.xls.
+- **[Score] 201210成绩.xls**: Duplicate 2012-10-20 / (missing location) / 富国平; kept 201210成绩.xls.
+- **[Score] 201210成绩.xls**: Duplicate 2012-10-20 / (missing location) / 林锦煌; kept 201210成绩.xls.
+- **[Score] 201210成绩.xls**: Duplicate 2012-10-20 / (missing location) / 潘斌; kept 201210成绩.xls.
+- **[Score] 201210成绩.xls**: Duplicate 2012-10-20 / (missing location) / 叶兴长; kept 201210成绩.xls.
+- **[Score] 201210成绩.xls**: Duplicate 2012-10-20 / (missing location) / 黄天霁; kept 201210成绩.xls.
+- **[Score] 201210成绩.xls**: Duplicate 2012-10-20 / (missing location) / 王钢; kept 201210成绩.xls.
+- **[Score] 201210成绩.xls**: Duplicate 2012-10-20 / (missing location) / 俞东雷; kept 201210成绩.xls.
+- **[Score] 201210成绩.xls**: Duplicate 2012-10-20 / (missing location) / 凌银华; kept 201210成绩.xls.
+- **[Score] 201210成绩.xls**: Duplicate 2012-10-20 / (missing location) / 田大弘; kept 201210成绩.xls.
+- **[Score] 201210成绩.xls**: Duplicate 2012-10-20 / (missing location) / 钟方盛; kept 201210成绩.xls.
+- **[Score] 201210成绩.xls**: Duplicate 2012-10-20 / (missing location) / 陈昆镇; kept 201210成绩.xls.
+- **[Score] 201210成绩.xls**: Duplicate 2012-10-20 / (missing location) / 张桂勇; kept 201210成绩.xls.
+- **[Score] 201210成绩.xls**: Duplicate 2012-10-20 / (missing location) / 蒋宝禄; kept 201210成绩.xls.
+- **[Score] 201210成绩.xls**: Duplicate 2012-10-20 / (missing location) / 李桐; kept 201210成绩.xls.
+- **[Score] 201210成绩.xls**: Duplicate 2012-10-20 / (missing location) / 薛立功; kept 201210成绩.xls.
+- **[Score] 201210成绩.xls**: Duplicate 2012-10-20 / (missing location) / 周世淙; kept 201210成绩.xls.
+- **[Score] 201210成绩.xls**: Duplicate 2012-10-20 / (missing location) / 朱德宇; kept 201210成绩.xls.
+- **[Score] 201210成绩.xls**: Duplicate 2012-10-20 / (missing location) / 齐方; kept 201210成绩.xls.
+- **[Score] 20121116成绩.xls**: Duplicate 2012-11-16 / （览海） / 赖志培; kept 20121116成绩.xls.
+- **[Score] 20121116成绩.xls**: Duplicate 2012-11-16 / （览海） / Michael陈; kept 20121116成绩.xls.
+- **[Score] 20121116成绩.xls**: Duplicate 2012-11-16 / （览海） / 王裕民; kept 20121116成绩.xls.
+- **[Score] 20121116成绩.xls**: Duplicate 2012-11-16 / （览海） / 张远航; kept 20121116成绩.xls.
+- **[Score] 20121116成绩.xls**: Duplicate 2012-11-16 / （览海） / 陈保郎; kept 20121116成绩.xls.
+- **[Score] 20121116成绩.xls**: Duplicate 2012-11-16 / （览海） / 富国平; kept 20121116成绩.xls.
+- **[Score] 20121116成绩.xls**: Duplicate 2012-11-16 / （览海） / 林锦煌; kept 20121116成绩.xls.
+- **[Score] 20121116成绩.xls**: Duplicate 2012-11-16 / （览海） / 潘斌; kept 20121116成绩.xls.
+- **[Score] 20121116成绩.xls**: Duplicate 2012-11-16 / （览海） / 叶兴长; kept 20121116成绩.xls.
+- **[Score] 20121116成绩.xls**: Duplicate 2012-11-16 / （览海） / 黄天霁; kept 20121116成绩.xls.
+- **[Score] 20121116成绩.xls**: Duplicate 2012-11-16 / （览海） / 王钢; kept 20121116成绩.xls.
+- **[Score] 20121116成绩.xls**: Duplicate 2012-11-16 / （览海） / 俞东雷; kept 20121116成绩.xls.
+- **[Score] 20121116成绩.xls**: Duplicate 2012-11-16 / （览海） / 凌银华; kept 20121116成绩.xls.
+- **[Score] 20121116成绩.xls**: Duplicate 2012-11-16 / （览海） / 田大弘; kept 20121116成绩.xls.
+- **[Score] 20121116成绩.xls**: Duplicate 2012-11-16 / （览海） / 钟方盛; kept 20121116成绩.xls.
+- **[Score] 20121116成绩.xls**: Duplicate 2012-11-16 / （览海） / 陈昆镇; kept 20121116成绩.xls.
+- **[Score] 20121116成绩.xls**: Duplicate 2012-11-16 / （览海） / 张桂勇; kept 20121116成绩.xls.
+- **[Score] 20121116成绩.xls**: Duplicate 2012-11-16 / （览海） / 蒋宝禄; kept 20121116成绩.xls.
+- **[Score] 20121116成绩.xls**: Duplicate 2012-11-16 / （览海） / 李桐; kept 20121116成绩.xls.
+- **[Score] 20121116成绩.xls**: Duplicate 2012-11-16 / （览海） / 薛立功; kept 20121116成绩.xls.
+- **[Score] 20121116成绩.xls**: Duplicate 2012-11-16 / （览海） / 周世淙; kept 20121116成绩.xls.
+- **[Score] 20121116成绩.xls**: Duplicate 2012-11-16 / （览海） / 朱德宇; kept 20121116成绩.xls.
+- **[Score] 20121116成绩.xls**: Duplicate 2012-11-16 / （览海） / 齐方; kept 20121116成绩.xls.
+- **[Score] 20121201成绩.xls**: Duplicate 2012-12-01 / (missing location) / 赖志培; kept 20121201成绩.xls.
+- **[Score] 20121201成绩.xls**: Duplicate 2012-12-01 / (missing location) / Michael陈; kept 20121201成绩.xls.
+- **[Score] 20121201成绩.xls**: Duplicate 2012-12-01 / (missing location) / 王裕民; kept 20121201成绩.xls.
+- **[Score] 20121201成绩.xls**: Duplicate 2012-12-01 / (missing location) / 张远航; kept 20121201成绩.xls.
+- **[Score] 20121201成绩.xls**: Duplicate 2012-12-01 / (missing location) / 陈保郎; kept 20121201成绩.xls.
+- **[Score] 20121201成绩.xls**: Duplicate 2012-12-01 / (missing location) / 富国平; kept 20121201成绩.xls.
+- **[Score] 20121201成绩.xls**: Duplicate 2012-12-01 / (missing location) / 林锦煌; kept 20121201成绩.xls.
+- **[Score] 20121201成绩.xls**: Duplicate 2012-12-01 / (missing location) / 潘斌; kept 20121201成绩.xls.
+- **[Score] 20121201成绩.xls**: Duplicate 2012-12-01 / (missing location) / 叶兴长; kept 20121201成绩.xls.
+- **[Score] 20121201成绩.xls**: Duplicate 2012-12-01 / (missing location) / 黄天霁; kept 20121201成绩.xls.
+- **[Score] 20121201成绩.xls**: Duplicate 2012-12-01 / (missing location) / 王钢; kept 20121201成绩.xls.
+- **[Score] 20121201成绩.xls**: Duplicate 2012-12-01 / (missing location) / 俞东雷; kept 20121201成绩.xls.
+- **[Score] 20121201成绩.xls**: Duplicate 2012-12-01 / (missing location) / 凌银华; kept 20121201成绩.xls.
+- **[Score] 20121201成绩.xls**: Duplicate 2012-12-01 / (missing location) / 田大弘; kept 20121201成绩.xls.
+- **[Score] 20121201成绩.xls**: Duplicate 2012-12-01 / (missing location) / 钟方盛; kept 20121201成绩.xls.
+- **[Score] 20121201成绩.xls**: Duplicate 2012-12-01 / (missing location) / 陈昆镇; kept 20121201成绩.xls.
+- **[Score] 20121201成绩.xls**: Duplicate 2012-12-01 / (missing location) / 张桂勇; kept 20121201成绩.xls.
+- **[Score] 20121201成绩.xls**: Duplicate 2012-12-01 / (missing location) / 蒋宝禄; kept 20121201成绩.xls.
+- **[Score] 20121201成绩.xls**: Duplicate 2012-12-01 / (missing location) / 李桐; kept 20121201成绩.xls.
+- **[Score] 20121201成绩.xls**: Duplicate 2012-12-01 / (missing location) / 薛立功; kept 20121201成绩.xls.
+- **[Score] 20121201成绩.xls**: Duplicate 2012-12-01 / (missing location) / 周世淙; kept 20121201成绩.xls.
+- **[Score] 20121201成绩.xls**: Duplicate 2012-12-01 / (missing location) / 朱德宇; kept 20121201成绩.xls.
+- **[Score] 20121201成绩.xls**: Duplicate 2012-12-01 / (missing location) / 齐方; kept 20121201成绩.xls.
+- **[Score] 20121201成绩.xls**: Duplicate 2012-12-01 / (missing location) / 李嘉政; kept 20121201成绩.xls.
+- **20150321成绩.xls**: Duplicate 2015-03-21 / (missing location) / 赖志培; kept 20150321成绩.xls.
+- **20150321成绩.xls**: Duplicate 2015-03-21 / (missing location) / Michael陈; kept 20150321成绩.xls.
+- **20150321成绩.xls**: Duplicate 2015-03-21 / (missing location) / 王裕民; kept 20150321成绩.xls.
+- **20150321成绩.xls**: Duplicate 2015-03-21 / (missing location) / 张远航; kept 20150321成绩.xls.
+- **20150321成绩.xls**: Duplicate 2015-03-21 / (missing location) / 富国平; kept 20150321成绩.xls.
+- **[20150418金沙湾乡村俱乐部] 20150418成绩.xls**: Duplicate 2015-04-18 / 常州金沙湾 / 赖志培; kept 20150418成绩.xls.
+- **[20150418金沙湾乡村俱乐部] 20150418成绩.xls**: Duplicate 2015-04-18 / 常州金沙湾 / Michael陈; kept 20150418成绩.xls.
+- **[20150418金沙湾乡村俱乐部] 20150418成绩.xls**: Duplicate 2015-04-18 / 常州金沙湾 / 王裕民; kept 20150418成绩.xls.
+- **[20150418金沙湾乡村俱乐部] 20150418成绩.xls**: Duplicate 2015-04-18 / 常州金沙湾 / 张远航; kept 20150418成绩.xls.
+- **[20150418金沙湾乡村俱乐部] 20150418成绩.xls**: Duplicate 2015-04-18 / 常州金沙湾 / 陈保郎; kept 20150418成绩.xls.
+- **[20150418金沙湾乡村俱乐部] 20150418成绩.xls**: Duplicate 2015-04-18 / 常州金沙湾 / 富国平; kept 20150418成绩.xls.
+- **[20150418金沙湾乡村俱乐部] 20150418成绩.xls**: Duplicate 2015-04-18 / 常州金沙湾 / 林锦煌; kept 20150418成绩.xls.
+- **[20150418金沙湾乡村俱乐部] 20150418成绩.xls**: Duplicate 2015-04-18 / 常州金沙湾 / 潘斌; kept 20150418成绩.xls.
+- **[20150418金沙湾乡村俱乐部] 20150418成绩.xls**: Duplicate 2015-04-18 / 常州金沙湾 / 叶兴长; kept 20150418成绩.xls.
+- **[20150418金沙湾乡村俱乐部] 20150418成绩.xls**: Duplicate 2015-04-18 / 常州金沙湾 / 黄天霁; kept 20150418成绩.xls.
+- **[20150418金沙湾乡村俱乐部] 20150418成绩.xls**: Duplicate 2015-04-18 / 常州金沙湾 / 王钢; kept 20150418成绩.xls.
+- **[20150418金沙湾乡村俱乐部] 20150418成绩.xls**: Duplicate 2015-04-18 / 常州金沙湾 / 俞东雷; kept 20150418成绩.xls.
+- **[20150418金沙湾乡村俱乐部] 20150418成绩.xls**: Duplicate 2015-04-18 / 常州金沙湾 / 凌银华; kept 20150418成绩.xls.
+- **[20150418金沙湾乡村俱乐部] 20150418成绩.xls**: Duplicate 2015-04-18 / 常州金沙湾 / 田大弘; kept 20150418成绩.xls.
+- **[20150418金沙湾乡村俱乐部] 20150418成绩.xls**: Duplicate 2015-04-18 / 常州金沙湾 / 钟方盛; kept 20150418成绩.xls.
+- **[20150418金沙湾乡村俱乐部] 20150418成绩.xls**: Duplicate 2015-04-18 / 常州金沙湾 / 陈昆镇; kept 20150418成绩.xls.
+- **[20150418金沙湾乡村俱乐部] 20150418成绩.xls**: Duplicate 2015-04-18 / 常州金沙湾 / 张桂勇; kept 20150418成绩.xls.
+- **[20150418金沙湾乡村俱乐部] 20150418成绩.xls**: Duplicate 2015-04-18 / 常州金沙湾 / 蒋宝禄; kept 20150418成绩.xls.
+- **[20150418金沙湾乡村俱乐部] 20150418成绩.xls**: Duplicate 2015-04-18 / 常州金沙湾 / 李桐; kept 20150418成绩.xls.
+- **[20150418金沙湾乡村俱乐部] 20150418成绩.xls**: Duplicate 2015-04-18 / 常州金沙湾 / 薛立功; kept 20150418成绩.xls.
+- **[20150418金沙湾乡村俱乐部] 20150418成绩.xls**: Duplicate 2015-04-18 / 常州金沙湾 / 周世淙; kept 20150418成绩.xls.
+- **[20150418金沙湾乡村俱乐部] 20150418成绩.xls**: Duplicate 2015-04-18 / 常州金沙湾 / 朱德宇; kept 20150418成绩.xls.
+- **[20150418金沙湾乡村俱乐部] 20150418成绩.xls**: Duplicate 2015-04-18 / 常州金沙湾 / 齐方; kept 20150418成绩.xls.
+- **[20150418金沙湾乡村俱乐部] 20150418成绩.xls**: Duplicate 2015-04-18 / 常州金沙湾 / 李嘉政; kept 20150418成绩.xls.
+- **[20150418金沙湾乡村俱乐部] 20150418成绩.xls**: Duplicate 2015-04-18 / 常州金沙湾 / 郭彪; kept 20150418成绩.xls.
+- **[20150418金沙湾乡村俱乐部] 20150418成绩.xls**: Duplicate 2015-04-18 / 常州金沙湾 / 林紫书; kept 20150418成绩.xls.
+- **[20150418金沙湾乡村俱乐部] 20150418成绩.xls**: Duplicate 2015-04-18 / 常州金沙湾 / 乔文骏; kept 20150418成绩.xls.
+- **20151121成绩.xls**: Duplicate 2015-11-21 / (missing location) / 李桐; kept 20151121成绩.xls.
+- **20151121成绩.xls**: Duplicate 2015-11-21 / (missing location) / 王钢; kept 20151121成绩.xls.
+- **20151121成绩.xls**: Duplicate 2015-11-21 / (missing location) / 王裕民; kept 20151121成绩.xls.
+- **20151121成绩.xls**: Duplicate 2015-11-21 / (missing location) / 林紫书; kept 20151121成绩.xls.
+- **20151121成绩.xls**: Duplicate 2015-11-21 / (missing location) / Michael陈; kept 20151121成绩.xls.
+- **20160910成绩.xlsx**: Duplicate 2016-09-10 / 龙山湖 / Michael陈; kept 20160910成绩.xlsx.
+- **20160910成绩.xlsx**: Duplicate 2016-09-10 / 龙山湖 / 王裕民; kept 20160910成绩.xlsx.
+- **20160910成绩.xlsx**: Duplicate 2016-09-10 / 龙山湖 / 陈保郎; kept 20160910成绩.xlsx.
+- **20160910成绩.xlsx**: Duplicate 2016-09-10 / 龙山湖 / 俞东雷; kept 20160910成绩.xlsx.
+- **20160910成绩.xlsx**: Duplicate 2016-09-10 / 龙山湖 / 凌银华; kept 20160910成绩.xlsx.
+- **20160910成绩.xlsx**: Duplicate 2016-09-10 / 龙山湖 / 田大弘; kept 20160910成绩.xlsx.
+- **20160910成绩.xlsx**: Duplicate 2016-09-10 / 龙山湖 / 陈昆镇; kept 20160910成绩.xlsx.
+- **20160910成绩.xlsx**: Duplicate 2016-09-10 / 龙山湖 / 齐方; kept 20160910成绩.xlsx.
+- **20160910成绩.xlsx**: Duplicate 2016-09-10 / 龙山湖 / 李嘉政; kept 20160910成绩.xlsx.
+- **20160910成绩.xlsx**: Duplicate 2016-09-10 / 龙山湖 / 郭彪; kept 20160910成绩.xlsx.
+- **20160910成绩.xlsx**: Duplicate 2016-09-10 / 龙山湖 / 陈晓; kept 20160910成绩.xlsx.
+- **20160910成绩.xlsx**: Duplicate 2016-09-10 / 龙山湖 / 冯晓斌; kept 20160910成绩.xlsx.
+- **20160910成绩.xlsx**: Duplicate 2016-09-10 / 龙山湖 / 柴斌荣; kept 20160910成绩.xlsx.
+- **201702成绩.xls**: Duplicate 2017-02-18 / 佘山 / 王裕民; kept 201702成绩.xls.
+- **201702成绩.xls**: Duplicate 2017-02-18 / 佘山 / 冯晓斌; kept 201702成绩.xls.
+- **201702成绩.xls**: Duplicate 2017-02-18 / 佘山 / 王钢; kept 201702成绩.xls.
+- **201702成绩.xls**: Duplicate 2017-02-18 / 佘山 / 乔文骏; kept 201702成绩.xls.
+- **201702成绩.xls**: Duplicate 2017-02-18 / 佘山 / 齐方; kept 201702成绩.xls.
+- **20210417成绩.xlsx**: Duplicate 2021-04-17 / (missing location) / 富国平; kept 20210417成绩.xlsx.
+- **20210417成绩.xlsx**: Duplicate 2021-04-17 / (missing location) / 叶兴长; kept 20210417成绩.xlsx.
+- **20210417成绩.xlsx**: Duplicate 2021-04-17 / (missing location) / 王钢; kept 20210417成绩.xlsx.
+- **20210417成绩.xlsx**: Duplicate 2021-04-17 / (missing location) / 钟方盛; kept 20210417成绩.xlsx.
+- **20210417成绩.xlsx**: Duplicate 2021-04-17 / (missing location) / 蒋宝禄; kept 20210417成绩.xlsx.
+- **20210417成绩.xlsx**: Duplicate 2021-04-17 / (missing location) / 李桐; kept 20210417成绩.xlsx.
+- **20210417成绩.xlsx**: Duplicate 2021-04-17 / (missing location) / 郭彪; kept 20210417成绩.xlsx.
+- **20210417成绩.xlsx**: Duplicate 2021-04-17 / (missing location) / 柴斌荣; kept 20210417成绩.xlsx.
+- **20210417成绩.xlsx**: Duplicate 2021-04-17 / (missing location) / 罗仕信; kept 20210417成绩.xlsx.
+- **20210417成绩.xlsx**: Duplicate 2021-04-17 / (missing location) / 朱洪文; kept 20210417成绩.xlsx.
+- **20210515成绩.xlsx**: Duplicate 2021-05-15 / (missing location) / 朱洪文; kept 20210515成绩.xlsx.
+- **20210515成绩.xlsx**: Duplicate 2021-05-15 / (missing location) / 乔文骏; kept 20210515成绩.xlsx.
+- **20210619成绩.xlsx**: Duplicate 2021-06-19 / (missing location) / 朱洪文; kept 20210619成绩.xlsx.
+- **20210619成绩.xlsx**: Duplicate 2021-06-19 / (missing location) / 乔文骏; kept 20210619成绩.xlsx.
+- **20210619成绩.xlsx**: Duplicate 2021-06-19 / (missing location) / 汤强; kept 20210619成绩.xlsx.
+- **20230318成绩明细.xlsx**: Duplicate 2023-03-18 / 汤臣 / 王裕民; kept 20230318成绩.xlsx.
+- **20230318成绩明细.xlsx**: Duplicate 2023-03-18 / 汤臣 / 富国平; kept 20230318成绩.xlsx.
+- **20230318成绩明细.xlsx**: Duplicate 2023-03-18 / 汤臣 / 林锦煌; kept 20230318成绩.xlsx.
+- **20230318成绩明细.xlsx**: Duplicate 2023-03-18 / 汤臣 / 叶兴长; kept 20230318成绩.xlsx.
+- **20230318成绩明细.xlsx**: Duplicate 2023-03-18 / 汤臣 / 黄天霁; kept 20230318成绩.xlsx.
+- **20230318成绩明细.xlsx**: Duplicate 2023-03-18 / 汤臣 / 王钢; kept 20230318成绩.xlsx.
+- **20230318成绩明细.xlsx**: Duplicate 2023-03-18 / 汤臣 / 俞东雷; kept 20230318成绩.xlsx.
+- **20230318成绩明细.xlsx**: Duplicate 2023-03-18 / 汤臣 / 凌银华; kept 20230318成绩.xlsx.
+- **20230318成绩明细.xlsx**: Duplicate 2023-03-18 / 汤臣 / 田大弘; kept 20230318成绩.xlsx.
+- **20230318成绩明细.xlsx**: Duplicate 2023-03-18 / 汤臣 / 钟方盛; kept 20230318成绩.xlsx.
+- **20230318成绩明细.xlsx**: Duplicate 2023-03-18 / 汤臣 / 陈昆镇; kept 20230318成绩.xlsx.
+- **20230318成绩明细.xlsx**: Duplicate 2023-03-18 / 汤臣 / 蒋宝禄; kept 20230318成绩.xlsx.
+- **20230318成绩明细.xlsx**: Duplicate 2023-03-18 / 汤臣 / 李桐; kept 20230318成绩.xlsx.
+- **20230318成绩明细.xlsx**: Duplicate 2023-03-18 / 汤臣 / 朱德宇; kept 20230318成绩.xlsx.
+- **20230318成绩明细.xlsx**: Duplicate 2023-03-18 / 汤臣 / 齐方; kept 20230318成绩.xlsx.
+- **20230318成绩明细.xlsx**: Duplicate 2023-03-18 / 汤臣 / 李嘉政; kept 20230318成绩.xlsx.
+- **20230318成绩明细.xlsx**: Duplicate 2023-03-18 / 汤臣 / 郭彪; kept 20230318成绩.xlsx.
+- **20230318成绩明细.xlsx**: Duplicate 2023-03-18 / 汤臣 / 冯晓斌; kept 20230318成绩.xlsx.
+- **20230318成绩明细.xlsx**: Duplicate 2023-03-18 / 汤臣 / 罗仕信; kept 20230318成绩.xlsx.
+- **20230318成绩明细.xlsx**: Duplicate 2023-03-18 / 汤臣 / 朱洪文; kept 20230318成绩.xlsx.
+- **20230318成绩明细.xlsx**: Duplicate 2023-03-18 / 汤臣 / 余海峰; kept 20230318成绩.xlsx.
+- **20230318成绩明细.xlsx**: Duplicate 2023-03-18 / 汤臣 / 沈高平; kept 20230318成绩.xlsx.
+- **20230318成绩明细.xlsx**: Duplicate 2023-03-18 / 汤臣 / 汤强; kept 20230318成绩.xlsx.
+- **20230318成绩明细.xlsx**: Duplicate 2023-03-18 / 汤臣 / 乔文骏; kept 20230318成绩.xlsx.
+- **20230318成绩明细.xlsx**: Duplicate 2023-03-18 / 汤臣 / 刘涛; kept 20230318成绩.xlsx.
+- **20230318成绩明细.xlsx**: Duplicate 2023-03-18 / 汤臣 / 高欣; kept 20230318成绩.xlsx.
+- **20230921成绩.xlsx**: Duplicate 2023-09-21 / 旗忠 / 王裕民; kept [20230921旗忠] 20230921成绩.xlsx.
+- **20230921成绩.xlsx**: Duplicate 2023-09-21 / 旗忠 / 富国平; kept [20230921旗忠] 20230921成绩.xlsx.
+- **20230921成绩.xlsx**: Duplicate 2023-09-21 / 旗忠 / 林锦煌; kept [20230921旗忠] 20230921成绩.xlsx.
+- **20230921成绩.xlsx**: Duplicate 2023-09-21 / 旗忠 / 叶兴长; kept [20230921旗忠] 20230921成绩.xlsx.
+- **20230921成绩.xlsx**: Duplicate 2023-09-21 / 旗忠 / 黄天霁; kept [20230921旗忠] 20230921成绩.xlsx.
+- **20230921成绩.xlsx**: Duplicate 2023-09-21 / 旗忠 / 王钢; kept [20230921旗忠] 20230921成绩.xlsx.
+- **20230921成绩.xlsx**: Duplicate 2023-09-21 / 旗忠 / 俞东雷; kept [20230921旗忠] 20230921成绩.xlsx.
+- **20230921成绩.xlsx**: Duplicate 2023-09-21 / 旗忠 / 凌银华; kept [20230921旗忠] 20230921成绩.xlsx.
+- **20230921成绩.xlsx**: Duplicate 2023-09-21 / 旗忠 / 田大弘; kept [20230921旗忠] 20230921成绩.xlsx.
+- **20230921成绩.xlsx**: Duplicate 2023-09-21 / 旗忠 / 钟方盛; kept [20230921旗忠] 20230921成绩.xlsx.
+- **20230921成绩.xlsx**: Duplicate 2023-09-21 / 旗忠 / 蒋宝禄; kept [20230921旗忠] 20230921成绩.xlsx.
+- **20230921成绩.xlsx**: Duplicate 2023-09-21 / 旗忠 / 李桐; kept [20230921旗忠] 20230921成绩.xlsx.
+- **20230921成绩.xlsx**: Duplicate 2023-09-21 / 旗忠 / 朱德宇; kept [20230921旗忠] 20230921成绩.xlsx.
+- **20230921成绩.xlsx**: Duplicate 2023-09-21 / 旗忠 / 齐方; kept [20230921旗忠] 20230921成绩.xlsx.
+- **20230921成绩.xlsx**: Duplicate 2023-09-21 / 旗忠 / 李嘉政; kept [20230921旗忠] 20230921成绩.xlsx.
+- **20230921成绩.xlsx**: Duplicate 2023-09-21 / 旗忠 / 郭彪; kept [20230921旗忠] 20230921成绩.xlsx.
+- **20230921成绩.xlsx**: Duplicate 2023-09-21 / 旗忠 / 冯晓斌; kept [20230921旗忠] 20230921成绩.xlsx.
+- **20230921成绩.xlsx**: Duplicate 2023-09-21 / 旗忠 / 罗仕信; kept [20230921旗忠] 20230921成绩.xlsx.
+- **20230921成绩.xlsx**: Duplicate 2023-09-21 / 旗忠 / 朱洪文; kept [20230921旗忠] 20230921成绩.xlsx.
+- **20230921成绩.xlsx**: Duplicate 2023-09-21 / 旗忠 / 余海峰; kept [20230921旗忠] 20230921成绩.xlsx.
+- **20230921成绩.xlsx**: Duplicate 2023-09-21 / 旗忠 / 沈高平; kept [20230921旗忠] 20230921成绩.xlsx.
+- **20230921成绩.xlsx**: Duplicate 2023-09-21 / 旗忠 / 汤强; kept [20230921旗忠] 20230921成绩.xlsx.
+- **20230921成绩.xlsx**: Duplicate 2023-09-21 / 旗忠 / 乔文骏; kept [20230921旗忠] 20230921成绩.xlsx.
+
+## Date mismatches
+
+Count: 9
+
+- **20191019成绩.xlsx**: Filename date 2019-10-19 does not match worksheet date(s): 2019-11-09.
+- **20200516成绩.xlsx**: Filename date 2020-05-16 does not match worksheet date(s): 2019-12-13.
+- **20200620成绩.xlsx**: Filename date 2020-06-20 does not match worksheet date(s): 2019-12-13.
+- **20200718成绩.xlsx**: Filename date 2020-07-18 does not match worksheet date(s): 2019-12-13.
+- **20200814成绩.xlsx**: Filename date 2020-08-14 does not match worksheet date(s): 2019-12-13.
+- **20201120成绩.xlsx**: Filename date 2020-11-20 does not match worksheet date(s): 2019-12-13, 2020-11-21.
+- **20210115海中海成绩.xlsx**: Filename date 2021-01-15 does not match worksheet date(s): 2019-12-13, 2021-01-14.
+- **20210717成绩.xlsx**: Filename date 2021-07-17 does not match worksheet date(s): 2019-12-13, 2021-07-16.
+- **20251015成绩.xlsx**: Filename date 2025-10-15 does not match worksheet date(s): 2019-12-13.
