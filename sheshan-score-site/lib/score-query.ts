@@ -1,5 +1,13 @@
 import type { ScoreRecord } from "./score-types";
 
+const EXCLUDED_PERSON_OPTIONS: ReadonlySet<string> = new Set([
+  "\u5434\u6e0a",
+  "姓名",
+  "李珂民",
+  "目前报名的20位",
+  "黄皓",
+]);
+
 export interface ScoreFilters {
   year?: number;
   month?: number;
@@ -38,7 +46,11 @@ export function getFilterOptions(records: readonly ScoreRecord[]): ScoreFilterOp
   return {
     years: [...new Set(records.map((record) => record.year))].sort((a, b) => b - a),
     months: [...new Set(records.map((record) => record.month))].sort((a, b) => a - b),
-    people: [...new Set(records.map((record) => record.person))].sort((a, b) => a.localeCompare(b)),
+    people: [...new Set(
+      records
+        .map((record) => record.person)
+        .filter((person) => !EXCLUDED_PERSON_OPTIONS.has(person)),
+    )].sort((a, b) => a.localeCompare(b)),
     locations: [...new Set(records.flatMap((record) => record.location ? [record.location] : []))]
       .sort((a, b) => a.localeCompare(b)),
   };

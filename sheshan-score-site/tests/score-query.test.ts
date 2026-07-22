@@ -74,6 +74,25 @@ test("returns unique sorted values for every filter control", () => {
   });
 });
 
+test("excludes known non-person placeholders from person options", () => {
+  const nonPeople = ["\u5434\u6e0a", "姓名", "李珂民", "目前报名的20位", "黄皓"];
+  const options = getFilterOptions([
+    ...records,
+    ...nonPeople.map((person, index) => ({
+      ...records[0],
+      eventId: `placeholder-${index}`,
+      person,
+    })),
+    { ...records[0], eventId: "normal-person", person: "王小明" },
+  ]);
+
+  for (const person of nonPeople) {
+    assert.ok(!options.people.includes(person), `${person} should not be a selectable person`);
+  }
+  assert.ok(options.people.includes("王小明"));
+  assert.deepEqual(options.people, [...options.people].sort((a, b) => a.localeCompare(b)));
+});
+
 test("latest event contains every participant including blank scores", () => {
   assert.deepEqual(getLatestEvent(records), {
     eventId: "a",
