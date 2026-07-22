@@ -2,12 +2,32 @@
 
 ## 已上线网址
 
-- 正式网址：https://sheshan-weekend-scores.oliver918-tw.chatgpt.site
+- 正式网址：https://scores.yayitech.com
+- Sites 原生网址：https://sheshan-weekend-scores.oliver918-tw.chatgpt.site
 - 访问方式：公开，任何持有网址的人都可以浏览，无需登录。
 - Sites 项目 ID：`appgprj_6a6023bfb8988191ac693e1774fc6871`
 - 当前版本：Version 1
 - 对应源码提交：`43e419908453ea1ee30356baeac491b2c2cc1b4e`
 - 部署 ID：`appgdep_6a6025a7ce9c8191b8e2c8209f50dd1c`
+
+## Yayitech 生产网址与域名结构
+
+- 总入口：https://www.yayitech.com
+- 佘山成绩：https://scores.yayitech.com
+- 九州旅行：https://kyushu.yayitech.com
+- 三个网址均使用公开 HTTPS；`www`、`scores`、`kyushu` 均为 CNAME，目标为 `custom-domains.chatgpt.site`。
+- 根域名 `yayitech.com` 保留现有旅行项目绑定；总入口固定使用 `www.yayitech.com`，避免与根域名职责混淆。
+
+总入口 Sites 元数据：
+
+- 项目 ID：`appgprj_6a604c9bafd4819193df4f4bc07a2753`
+- Sites 原生网址：https://yayitech-site-hub.oliver918-tw.chatgpt.site
+- 当前版本：Version 1
+- 对应源码提交：`7b5baa63054c6b27e6d335d399828ea0554f7da1`
+- 部署 ID：`appgdep_6a604e6219f481918a6b9664c8812fe7`
+- `www.yayitech.com` 自定义域名 ID：`appgdom_6a604ed0feb481919c0c5151cceef93d`
+
+以后新增项目时，分配新的语义化子域名，并在总入口新增一张永久项目卡片；不要复用或替换现有项目的子域名。
 
 ## 当前数据与规则
 
