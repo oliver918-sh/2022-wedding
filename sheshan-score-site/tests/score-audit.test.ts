@@ -51,9 +51,14 @@ test("the audit rejects changes to every required historical assertion", async (
   tooFewPeople.records = (tooFewPeople.records as Array<Record<string, unknown>>).filter((record, index) => record.date !== "2026-06-17" || index !== 0);
   assert.throws(() => audit(tooFewPeople), /latest event people/);
 
+  const duplicateLatestPerson = cloneDataset(dataset);
+  const latestPeople = (duplicateLatestPerson.records as Array<Record<string, unknown>>).filter((record) => record.date === "2026-06-17");
+  latestPeople[1]!.person = latestPeople[0]!.person;
+  assert.throws(() => audit(duplicateLatestPerson), /unique non-empty participant names/);
+
   const invalidRank = cloneDataset(dataset);
   (invalidRank.records as Array<Record<string, unknown>>).find((record) => record.rank === 1)!.rank = 6;
-  assert.throws(() => audit(invalidRank), /public ranks/);
+  assert.throws(() => audit(invalidRank), /record \d+ rank/);
 
   const noNullScores = cloneDataset(dataset);
   (noNullScores.records as Array<Record<string, unknown>>).forEach((record) => {
@@ -66,4 +71,30 @@ test("the audit rejects changes to every required historical assertion", async (
   assert.throws(() => audit(missingIssueFilename), /source filename/);
 
   assert.ok(issues.length > 0);
+});
+
+test("the audit rejects malformed required record fields before aggregating", async () => {
+  const audit = await loadAudit();
+  const dataset = await loadDataset();
+  const invalidValues: Array<[string, unknown]> = [
+    ["eventId", ""],
+    ["date", "2026/06/17"],
+    ["year", 2026.5],
+    ["month", 13],
+    ["person", ""],
+    ["score", "invalid"],
+    ["rank", 6],
+    ["location", 42],
+    ["sourceFile", ""],
+  ];
+
+  for (const [field, value] of invalidValues) {
+    const invalid = cloneDataset(dataset);
+    (invalid.records as Array<Record<string, unknown>>)[0]![field] = value;
+    assert.throws(() => audit(invalid), new RegExp(`record 0 ${field}`));
+  }
+
+  const mismatchedYear = cloneDataset(dataset);
+  (mismatchedYear.records as Array<Record<string, unknown>>)[0]!.year = 2025;
+  assert.throws(() => audit(mismatchedYear), /record 0 year must match date/);
 });
