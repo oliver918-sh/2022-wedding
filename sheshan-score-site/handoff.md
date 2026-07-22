@@ -79,3 +79,11 @@ npm run build
 - 网站使用全球 HTTPS 托管并已设为公开；仍建议分别请一位中国大陆和一位海外队友用实际网络打开确认当地线路体验。
 - 历史资料中的 84 场缺少地点会在页面显示“未标明”，来源文件已列在导入报告中。
 - 原始成绩表不存入代码仓库，继续以桌面 `score` 文件夹作为导入来源。
+
+## DNS 收尾事项（2026-07-22）
+
+- `www.yayitech.com` 已完成转移到总入口项目；Sites 状态、服务商状态和 SSL 状态均为 `active`。
+- 新网 DNS 目前仍同时保留新旧两组验证 TXT。日后清理时，只删除以下旧值：
+  - `openai-site-verification=DFg7Xbhl9Blh_G5JiXzxGMASUmXvipA3G25Wqm4BsW4`
+  - `51b5a4f9-b2ed-4430-9b93-2a5e30a4f270`
+- 必须保留新的 TXT 值、`www` CNAME，以及根域名、`scores`、`kyushu` 的全部记录。
