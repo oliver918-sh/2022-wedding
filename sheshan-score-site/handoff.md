@@ -87,3 +87,25 @@ npm run build
   - `openai-site-verification=DFg7Xbhl9Blh_G5JiXzxGMASUmXvipA3G25Wqm4BsW4`
   - `51b5a4f9-b2ed-4430-9b93-2a5e30a4f270`
 - 必须保留新的 TXT 值、`www` CNAME，以及根域名、`scores`、`kyushu` 的全部记录。
+
+## 腾讯 EdgeOne 迁移（2026-07-22 晚）
+
+为解决 `custom-domains.chatgpt.site` 在中国大陆无法访问的问题，三个网站已复制到腾讯云 EdgeOne Pages，项目均选择「全球可用区（含中国大陆）」并部署成功：
+
+- `yayitech-hub`：总入口
+- `sheshan-scores`：成绩网站
+- `kyushu-golf`：九州旅行网站
+
+新网 CNAME 已切换为：
+
+- `www.yayitech.com` → `www.yayitech.com.pages.dnsoe6.com`
+- `scores.yayitech.com` → `scores.yayitech.com.pages.dnsoe6.com`
+- `kyushu.yayitech.com` → `kyushu.yayitech.com.pages.dnsoe5.com`
+
+2026-07-22 晚已从新网权威 DNS、腾讯 DNS `119.29.29.29` 和阿里 DNS `223.5.5.5` 验证以上三条解析全部生效。三个域名均选择 EdgeOne 免费证书；需要继续确认签发完成、HTTPS 正常，以及中国大陆实际网络可访问。
+
+用于再次上传的静态包保存在：
+
+- `C:\Users\olive\Documents\Workspace\edgeone-upload\yayitech-hub.zip`
+- `C:\Users\olive\Documents\Workspace\edgeone-upload\sheshan-scores.zip`
+- `C:\Users\olive\Documents\Workspace\edgeone-upload\kyushu-golf.zip`
