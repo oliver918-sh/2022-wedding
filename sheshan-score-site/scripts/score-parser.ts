@@ -25,6 +25,16 @@ interface HeaderDate extends Required<DateParts> {
 const dateToken = /(?:(\d{4})\s*[/-]\s*)?(\d{1,2})\s*[/-]\s*(\d{1,2})/g;
 const locationSeparator = /^[\s,，:：;；|｜—–-]+|[\s,，:：;；|｜—–-]+$/g;
 
+function isCalendarDate(year: number, month: number, day: number): boolean {
+  const date = new Date(Date.UTC(year, month - 1, day));
+  return Number.isInteger(year)
+    && Number.isInteger(month)
+    && Number.isInteger(day)
+    && date.getUTCFullYear() === year
+    && date.getUTCMonth() === month - 1
+    && date.getUTCDate() === day;
+}
+
 function filenameDate(filename: string): DateParts | null {
   const match = filename.match(/(\d{4})(\d{2})(\d{2})?/);
   if (!match) return null;
@@ -32,9 +42,15 @@ function filenameDate(filename: string): DateParts | null {
   const year = Number(match[1]);
   const month = Number(match[2]);
   const day = match[3] === undefined ? undefined : Number(match[3]);
-  return month >= 1 && month <= 12 && (day === undefined || (day >= 1 && day <= 31))
+  return month >= 1 && month <= 12 && (day === undefined || isCalendarDate(year, month, day))
     ? { year, month, day }
     : null;
+}
+
+function hasInvalidFilenameDate(filename: string): boolean {
+  const match = filename.match(/(\d{4})(\d{2})(\d{2})?/);
+  if (!match || match[3] === undefined) return false;
+  return !isCalendarDate(Number(match[1]), Number(match[2]), Number(match[3]));
 }
 
 function formatDate({ year, month, day }: Required<DateParts>): string {
@@ -46,11 +62,20 @@ function matchingHeaderDate(line: string, expected: DateParts | null): HeaderDat
     const year = match[1] === undefined ? expected?.year : Number(match[1]);
     const month = Number(match[2]);
     const day = Number(match[3]);
-    if (year === undefined || month < 1 || month > 12 || day < 1 || day > 31) continue;
+    if (year === undefined || !isCalendarDate(year, month, day)) continue;
     if (expected && (year !== expected.year || month !== expected.month || (expected.day !== undefined && day !== expected.day))) continue;
     return { year, month, day, token: match[0], index: match.index ?? 0 };
   }
   return null;
+}
+
+function hasInvalidHeaderDate(line: string, expected: DateParts | null): boolean {
+  for (const match of line.matchAll(dateToken)) {
+    const year = match[1] === undefined ? expected?.year : Number(match[1]);
+    if (year === undefined) continue;
+    if (!isCalendarDate(year, Number(match[2]), Number(match[3]))) return true;
+  }
+  return false;
 }
 
 function cleanLocation(value: string): string | null {
@@ -91,11 +116,14 @@ export function normalizeRank(value: unknown): RankValue {
 
 export function parseHeader(lines: readonly unknown[], filename: string): ParsedHeader {
   const expected = filenameDate(filename);
+  const invalidFilenameDate = hasInvalidFilenameDate(filename);
   let selected: HeaderDate | null = null;
   let selectedLine = "";
+  let invalidHeaderDate = false;
 
   for (let index = lines.length - 1; index >= 0; index -= 1) {
     const line = text(lines[index]);
+    if (hasInvalidHeaderDate(line, expected)) invalidHeaderDate = true;
     const candidate = matchingHeaderDate(line, expected);
     if (candidate) {
       selected = candidate;
@@ -104,13 +132,13 @@ export function parseHeader(lines: readonly unknown[], filename: string): Parsed
     }
   }
 
-  const date = selected
+  const date = invalidFilenameDate || invalidHeaderDate ? "" : selected
     ? formatDate({ year: selected.year, month: selected.month, day: selected.day })
     : expected?.day === undefined ? "" : formatDate({ year: expected.year, month: expected.month, day: expected.day });
   const location = (selected ? locationBesideDate(selectedLine, selected) : null) ?? filenameLocation(filename);
   const issues: ImportIssue[] = [];
 
-  if (!date) issues.push({ type: "parse-error", file: filename, detail: "No date matching the filename was found." });
+  if (!date) issues.push({ type: "parse-error", file: filename, detail: "No valid calendar date matching the filename was found." });
   if (!location) issues.push({ type: "missing-location", file: filename, detail: "No location was found in the header or filename." });
   return { date, location, issues };
 }
@@ -126,6 +154,9 @@ export function parseWorksheet(rows: readonly unknown[][], filename: string): Pa
   const scoreIndex = header.findIndex((cell) => text(cell) === "Total");
   const rankIndex = header.findIndex((cell) => ["名次", "排名"].includes(text(cell)));
   const parsedHeader = parseHeader(rows.slice(0, headerIndex).map((row) => row[0]), filename);
+  if (parsedHeader.issues.some((issue) => issue.type === "parse-error")) {
+    return { records: [], issues: parsedHeader.issues };
+  }
   const [year, month] = parsedHeader.date.split("-").map(Number);
   const eventId = `${parsedHeader.date}|${parsedHeader.location ?? ""}`;
   const records: ScoreRecord[] = [];

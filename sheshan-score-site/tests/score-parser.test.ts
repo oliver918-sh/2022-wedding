@@ -22,6 +22,28 @@ test("reports a missing location instead of guessing", () => {
   assert.equal(parsed.issues[0]?.type, "missing-location");
 });
 
+test("rejects an impossible filename date and publishes no rows", () => {
+  const parsed = parseWorksheet([
+    ["2026/2/28 东庄"],
+    ["序号", "姓名", "Total"],
+    [1, "Alice", 91],
+  ], "20260230成绩.xlsx");
+
+  assert.deepEqual(parsed.records, []);
+  assert.equal(parsed.issues.some((issue) => issue.type === "parse-error"), true);
+});
+
+test("rejects an impossible header date and publishes no rows", () => {
+  const parsed = parseWorksheet([
+    ["2/30 东庄"],
+    ["序号", "姓名", "Total"],
+    [1, "Alice", 91],
+  ], "20260228成绩.xlsx");
+
+  assert.deepEqual(parsed.records, []);
+  assert.equal(parsed.issues.some((issue) => issue.type === "parse-error"), true);
+});
+
 test("preserves blank and literal unfinished scores", () => {
   assert.equal(normalizeScore(undefined), null);
   assert.equal(normalizeScore(""), null);
